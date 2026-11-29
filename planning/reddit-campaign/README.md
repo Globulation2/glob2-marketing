@@ -36,6 +36,13 @@ The account meets the r/IndieGaming age minimum and has visible posting history.
 | [r/OpenSourceGames](https://www.reddit.com/r/opensourcegames/comments/1y40lpu/globulation_2_remastered_the_free_opensource_rts/) | Submitted under the maintainer account. Reddit displayed awaiting moderator approval. |
 | [r/FreeGames](https://www.reddit.com/r/freegames/comments/1y40n7k/globulation_2_a_free_opensource_colony_rts_for/) | Submitted with the Indie Game flair and official downloads link. Reddit displayed removed by the moderators. The later AutoModerator comment identifies the under-10 total karma threshold. The planned follow-up comment was left unsent. |
 | [r/linux_gaming](https://www.reddit.com/r/linux_gaming/comments/1y41ei1/globulation_2_an_old_linux_rts_classic_remastered/) | Submitted the maintainer’s dictated post with approved corrections and the remaster’s AI disclosures. Verified the thread and its appearance in the subreddit feed immediately after submission. |
+| [r/Games](https://www.reddit.com/r/Games/comments/1y8has8/) | Bradley revised and published the post on November 29, 2026 with the Indie Sunday flair. The thread and body were publicly visible at verification. See the [published copy](gaming-drafts.md#published-copy). |
+
+## Reddit's crosspost suggestions (November 29, 2026)
+
+- **r/BaseBuildingGames** is the strongest new fit. The rules allow developers to share games where base building is central, prohibit reposts and link dumps, and require videos to be shared in text posts. Use a fresh text post with the Self Promo/Dev Post flair. Lead with how the player staffs buildings, keeps the colony fed, and balances outward expansion against defense. Include the gameplay link in the body and disclose the developer relationship and relevant AI use. [Community rules](https://www.reddit.com/r/BaseBuildingGames/about/) · [Comparable developer post](https://www.reddit.com/r/BaseBuildingGames/comments/1ux4dpw/)
+- **r/opensourcegames** fits the project. The community requires English and OSI-licensed content, and asks for access to game source. The existing campaign submission was last publicly observed awaiting moderator approval. Leave that submission in place and skip a duplicate. [Community rules](https://www.reddit.com/r/opensourcegames/about/) · [Existing submission](https://www.reddit.com/r/opensourcegames/comments/1y40lpu/)
+- **r/4Xgaming** is a weak genre fit for a colony RTS. Rule 5 directs self-promotion to the designated thread, with exceptions subject to moderator approval. Skip the suggested crosspost. [Community rules](https://www.reddit.com/r/4Xgaming/about/) · [Moderator guidance](https://www.reddit.com/r/4Xgaming/comments/1y1zudy/)
 
 ## Before any submission
 

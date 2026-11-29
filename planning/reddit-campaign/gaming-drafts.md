@@ -57,6 +57,28 @@ Reviewed November 23, 2026 against the public subreddit rules, current desktop r
 
 Scores are snapshots. Seven visible top-all-time Indie Sunday results linked to YouTube, including two posts for one game. The selected YouTube trailer shows combat, building, and harvesting. Check posting eligibility and the 60-day window at submission time. [Current Indie Sunday guidelines](https://www.reddit.com/r/Games/comments/1y866iv/)
 
+### Published copy
+
+Bradley revised and published this [Indie Sunday post](https://www.reddit.com/r/Games/comments/1y8has8/) on November 29, 2026. The thread and body were publicly visible when checked. This is the submitted wording.
+
+> **Globulation 2 Remaster - Bradley Arsenault - A free colony RTS where units choose their own jobs**
+>
+> Hi, I’m Bradley, one of the developers of Globulation 2. Glob is an open source strategy game with a rich history going back 20 years. I started working on it as a teenager, writing an AI opponent called Nicowar. It’s the game I learned C++ on. I loved the game so much that 3 months ago, I decided to remaster it for modern platforms and see if I could revive enough of a community to get multiplayer games going again. That remaster is launching now!
+>
+> Glob has fast paced gameplay with matches lasting typically between 1 to 2 hours (not an all night commitment like civ). It has an innovative control scheme where you don't need to control individual units, and instead just set high level jobs to be done and priorities and the Globs sort themselves out. I can drop an attack flag and go back to keeping the colony fed while my warriors find their own way there.
+>
+> This allows you to have huge bases, large economies and highly tactical territorial battles without the frenetic clicking you might see in a Supreme Commander or its kin.
+>
+> [Watch the 30-second gameplay trailer](https://www.youtube.com/watch?v=ePjCwY8fryc)
+>
+> Three months ago, when I opened Glob, it still defaulted to an 800×600 window. Like from the CRT days.
+>
+> We’ve since completely remade the entire game engine - everything from upgrading the graphics and rendering to support HD and pixel displays, revamping the multiplayer experience, implementing almost 60+ new map generators, implementing three new AI's with different play styles (including one so strong it plays in a league of its own), porting it over to mobile devices and making several browser ports like this instant play version that can be downloaded in under 15mb: [https://app.glob2.online/play/lite/](https://app.glob2.online/play/lite/)
+>
+> It’s free and open source on Linux, Windows, and macOS. [Download the game](https://glob2.online/downloads/) · [Source code](https://github.com/Globulation2/glob2)
+>
+> We teamed up with AI coding agents to execute this remaster and used several upscale models to upgrade the artwork from early 2000s 32x32 images to modern pixel densities at 128x128. Every AI upscale was meticulously tuned by me to get the appearance just right - this wasn't a slop job. AI at its finest in my opinion.
+
 ## r/IndieGaming
 
 **Format.** Use the approved strategic-view screenshot and include the explanatory text and disclosure in the submission body. A text post with the image inserted is a fallback if the image composer lacks room for both. A later native clip can replace it if verified. Check that the account is at least one week old, has a real posting history, and has not submitted to the subreddit in the preceding two weeks. Use the official landing page and omit raw download files, link shorteners, mobile links and livestreams. Disclose specific generative AI assistance in development and promotion in the submission. Recheck eligibility if reliance on generative AI is substantial, given the subreddit’s exclusion for games that heavily utilize or rely on it. [Community rules](https://www.reddit.com/r/IndieGaming/)
