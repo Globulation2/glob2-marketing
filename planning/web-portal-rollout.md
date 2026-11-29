@@ -18,7 +18,7 @@ Evidence levels used below: **prepared** (drafted locally), **saved** (stored on
 |---|---|---|
 | Game Jolt | **Live** with release 0.11.903 (0.11.9.3) since 2026-11-29; textured terrain verified on gamejolt.net | Launch devlog post (awaiting approval) |
 | Newgrounds | Published 2026-11-28, then un-published by Newgrounds for an unnamed terms violation; support emailed 2026-11-28, no reply yet. Project 8315233 holds the 0.11.9.3 zip ("Ready to be Published", preview verified 2026-11-29) | Do not republish until Newgrounds replies |
-| CrazyGames | 0.11.9.1 submitted 2026-11-28 (Basic Launch); **rejected** 2026-11-29 11:26 UTC: "The overall quality of the game does not yet meet the expectations of our platform" | Owner (2026-11-29): leave it; resubmit only with a build that addresses the quality guidelines |
+| CrazyGames | 0.11.9.1 (lite) **rejected** 2026-11-29 11:26 UTC for overall quality. Owner decision 2026-11-29: no further CrazyGames submission | None |
 | GameDistribution | Developer application submitted, awaiting approval | Game ID from the dashboard, then upload |
 | Yandex Games | Parked | Not accepting new developer applications; the full build is also over its 100 MB limit |
 | Poki | Submit form filled 2026-11-28 with the hosted lite link (serves 0.11.9.3 since 2026-11-29 14:31 UTC); Submit is the owner's | Lite edition is ready (8 MB startup); needs a lite portal package, then apply |
@@ -385,3 +385,6 @@ Listing research for every portal (2026-11-26, commit 1f95e7b): see the `analysi
 - **Ads:** storefront-v2 copy says "No ads". CrazyGames, GameDistribution, Yandex and Poki run their own ads around or inside games, so the claim needs scoping per portal before those listings go live. See [storefront v2 claims](../facts/storefront-claims.md).
 - **Game Jolt development stage:** Early Access or Complete/Stable.
 - **Game Jolt devlog:** whether to post a launch devlog. The comparison found devlog posting is the main gap against top games.
+
+**CrazyGames dropped, 2026-11-29.** After the rejection the owner pointed out that the standard build's initial download is far below its full size. Measured locally: the lite upload fetches 25.7 MB uncompressed, 10.9 MB gzip, before the first lesson (the QA Tool reported 10.3 MB, so CrazyGames counts compressed transfer). The standard 0.11.9.3 upload fetches 52.0 MB uncompressed, 25.8 MB gzip, before the menu (about 40 MB with translations, CJK font and music sets; the HD art streams in afterwards). So the full build fits the 50 MB initial download, and the lite choice rested on uncompressed figures. A standard CrazyGames package was built (`glob2-0.11.9.3-crazygames.zip`, 207.6 MB unpacked, 540 files), and glob2 PR 2024 switches the release's CrazyGames leg to the standard edition. The rejected game takes no new version: CrazyGames' FAQ allows only a new submission with "clear improvements". The owner decided not to submit to CrazyGames again.
+
