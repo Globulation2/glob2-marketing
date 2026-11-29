@@ -38,7 +38,9 @@ Reviewed November 23, 2026 against the public subreddit rules, current desktop r
 >
 > [Watch the 30-second gameplay trailer](https://www.youtube.com/watch?v=ePjCwY8fryc)
 >
-> When I reopened Glob, it still defaulted to an 800×600 window. The remaster has HD graphics, new map generators, and rebuilt online multiplayer with casual and ranked matches. The part I keep coming back for is the same one I loved as a teenager: trying to grow a colony fast enough to put pressure on my opponent without running out of food.
+> When I opened Glob again, it still defaulted to an 800×600 window. We’ve since moved it to SDL3, upgraded the graphics to HD, added new map generators, and rebuilt online multiplayer.
+>
+> Once I got back to playing full matches, I remembered how much I loved building up a big colony, pushing hard with my warriors, and trying to keep everyone fed through it all. I keep telling myself I’ll play one more match.
 >
 > It’s free and open source on Linux, Windows, and macOS. [Download the game](https://glob2.online/downloads/) · [Source code](https://github.com/Globulation2/glob2)
 >
