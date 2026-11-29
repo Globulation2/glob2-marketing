@@ -16,8 +16,8 @@ Evidence levels used below: **prepared** (drafted locally), **saved** (stored on
 
 | Portal | State | Next step |
 |---|---|---|
-| Game Jolt | **Live** again 2026-11-26 with release 0.11.802 (textured terrain verified on gamejolt.net) | Launch devlog post (awaiting approval); next release brings the Quit fix |
-| Newgrounds | Draft project 8315233 **saved** with 0.11.8.2; preview verified 2026-11-26 | Publish (awaiting the user's go-ahead) |
+| Game Jolt | **Live** with release 0.11.903 (0.11.9.3) since 2026-11-29; textured terrain verified on gamejolt.net | Launch devlog post (awaiting approval) |
+| Newgrounds | Project 8315233 holds the 0.11.9.3 zip ("Ready to be Published", 2026-11-29); preview verified. The editor says the project is un-published from the game section | Publish (awaiting the user's go-ahead) |
 | CrazyGames | Developer portal set up; nothing submitted | Needs a build with portal mode and a first download under 50 MB |
 | GameDistribution | Developer application submitted, awaiting approval | Game ID from the dashboard, then upload |
 | Yandex Games | Parked | Not accepting new developer applications; the full build is also over its 100 MB limit |
@@ -182,6 +182,10 @@ The owner has confirmed with the original authors that they are happy for the ga
 - The main menu has Discord community and no Play online.
 - During the lesson the game showed "High-resolution artwork is off for this session to keep…": the runtime turned HD art off in this browser session. This is worth checking with the HD-art work.
 
+**Game Jolt 0.11.903 live, 2026-11-29.** For patch 0.11.9.3 (memory use and visual glitches), the owner asked to update the portal copies. Claude downloaded `glob2-0.11.9.3-gamejolt.zip` (117 MB) from browser-release run 46268057543, opened a new release, and set the version to 0.11.903. The owner uploaded the zip as the browser build. Claude turned on fit to screen (HTTPS on), saved the build (Active) and saved the release as a draft. After the owner said "Publish Game Jolt", Claude published it.
+- The public page lists version 0.11.903.
+- gamejolt.net loads the main menu with textured terrain, the HD buildings and version 0.11.9.3.
+
 ### Terrain defect in release 0.11.801
 
 Reported by the user on 2026-11-26, after the page went public: the Game Jolt build has the flat-colour terrain flaw. Cause: Game Jolt sends no cross-origin isolation headers, so the game uses the single-threaded browser runtime. In v0.11.8.1 that runtime draws every terrain tile as flat colour. The fix, Globulation2/glob2#1932, merged after v0.11.8.1, so it reaches Game Jolt only with the next release tag. GamePix is waiting on the same release ([GamePix launch](gamepix-launch.md)). The user chose to **unlist** the page until then. It was unlisted on 2026-11-26 (dashboard badge "Unlisted", site API status 0), so it is still reachable by link but not in listings. Re-publish after the fixed release is uploaded and the terrain is checked visually, then post the [launch devlog](gamejolt-devlog.md). My earlier check, that the game "loaded to the Introduction screen", confirmed only that it loads, not that the terrain draws correctly.
@@ -207,6 +211,8 @@ The user uploaded the release run's standard `glob2-0.11.8.2-gamepix.zip` to my.
 **Defect found:** in that 800×450 desktop frame the game shows the phone's "Left or right hand?" prompt. Choosing "Use desktop layout" and confirming brings the same prompt back, in a loop. A mouse player can only continue by picking a hand, which gives the touch layout.
 
 Cause, from the glob2 code: `Application::mainMenu` asks whenever `Glob2UI::touchPresentation()` is true. That is `phonePresentationRequested()`, which equals `adaptedControls()` = touch input **or** the compact layout. Compact is chosen when the usable area is under 480 px tall, or narrower than 480 px plus the panel width. "Use desktop layout" turns touch off but cannot make the frame fit, so the layout stays compact and the prompt returns. Any portal that embeds the game below 480 px tall on desktop is affected. Fix: Globulation2/glob2#1941 (opened 2026-11-26) asks for the thumb side only on touch hosts. Verified in an 800×450 simulated-portal frame (mouse: straight to the compact main menu) and on the iPhone simulator (touch: still asked).
+
+**0.11.9.3 file, 2026-11-29.** The owner uploaded `glob2-0.11.9.3-newgrounds.zip` (117 MB, from browser-release run 46268057543). It replaced the 0.11.8.2 file. Embed 1280×720 and touchscreen friendly carried over, and the file reads "Ready to be Published". In Newgrounds' preview, the game loads to the main menu with textured terrain, the HD buildings and version 0.11.9.3. Publish Changes was not clicked. The editor shows "This project has been un-published from the game section", and an earlier note links portal/view/1064794, so the project may have been published once. Publishing waits for the owner.
 
 **Listing optimisation applied 2026-11-26** (entry BL8O73, from [portal listing copy](portal-listing-copy.md)):
 - Orientation changed from All to Landscape (GP-4).
