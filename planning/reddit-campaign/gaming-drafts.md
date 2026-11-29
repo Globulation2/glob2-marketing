@@ -79,6 +79,26 @@ Bradley revised and published this [Indie Sunday post](https://www.reddit.com/r/
 >
 > We teamed up with AI coding agents to execute this remaster and used several upscale models to upgrade the artwork from early 2000s 32x32 images to modern pixel densities at 128x128. Every AI upscale was meticulously tuned by me to get the appearance just right - this wasn't a slop job. AI at its finest in my opinion.
 
+## r/BaseBuildingGames
+
+**Format.** Fresh text post with the Self Promo/Dev Post flair. The community welcomes developers sharing games where base building is central. Put the gameplay link in the body, check for duplicate posts, and be available to answer questions. [Community rules](https://www.reddit.com/r/BaseBuildingGames/about/)
+
+**Title**
+
+> In Globulation 2, a bigger base only works if you can keep it fed
+
+**Draft**
+
+> In Globulation 2, something as simple as where you build the next inn can change how your whole base runs. Put it near wheat and your workers have a short trip to bring food in. Put it closer to the edge of your base and it can feed globs farther out, but now you're asking workers to haul wheat while you're trying to build out there too.
+>
+> I’m Bradley, one of the developers. I started working on Glob as a teenager and came back to remaster it. You pick where buildings go and how many workers each one needs. The globs take the jobs and find their own routes. Start too many buildings at once and suddenly the inns are short on wheat because your workers are busy hauling materials.
+>
+> [Here’s 30 seconds of gameplay](https://www.youtube.com/watch?v=ePjCwY8fryc), including workers bringing in wheat and an inn going up. The remaster has HD graphics, new map generators, and rebuilt online multiplayer. It’s free and open source on Linux, Windows, and macOS. [Download Globulation 2](https://glob2.online/downloads/) · [Source code](https://github.com/Globulation2/glob2)
+>
+> For those of you who play builders with autonomous workers, how much control do you like to have over who does what?
+>
+> We used generative AI to assist with some code and translations, generate some terrain tiles, and upscale some sprites. I also used AI to help edit this post.
+
 ## r/IndieGaming
 
 **Format.** Use the approved strategic-view screenshot and include the explanatory text and disclosure in the submission body. A text post with the image inserted is a fallback if the image composer lacks room for both. A later native clip can replace it if verified. Check that the account is at least one week old, has a real posting history, and has not submitted to the subreddit in the preceding two weeks. Use the official landing page and omit raw download files, link shorteners, mobile links and livestreams. Disclose specific generative AI assistance in development and promotion in the submission. Recheck eligibility if reliance on generative AI is substantial, given the subreddit’s exclusion for games that heavily utilize or rely on it. [Community rules](https://www.reddit.com/r/IndieGaming/)
