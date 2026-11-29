@@ -22,7 +22,7 @@ Evidence levels used below: **prepared** (drafted locally), **saved** (stored on
 | GameDistribution | Developer application submitted, awaiting approval | Game ID from the dashboard, then upload |
 | Yandex Games | Parked | Not accepting new developer applications; the full build is also over its 100 MB limit |
 | Poki | Submit form filled 2026-11-28 with the hosted lite link (serves 0.11.9.3 since 2026-11-29 14:31 UTC); Submit is the owner's | Lite edition is ready (8 MB startup); needs a lite portal package, then apply |
-| GamePix | 0.11.9.1 release in review since 2026-11-28; the Build tab has no upload while in review | After the review: new release with the 0.11.9.3 zip |
+| GamePix | 0.11.9.1 review cancelled 2026-11-29 at the owner's request; 0.11.9.3 uploaded, preview verified and submitted for review the same day | Publish when approved |
 | Armor Games | Pitch email **prepared** as a draft, not sent | The user checks the generative-AI disclosure line and sends it |
 
 ## Build and packaging (glob2 repository)

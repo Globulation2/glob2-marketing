@@ -230,6 +230,11 @@ Status: **approved by the owner** ("Approve and add") and **saved on GamePix**. 
 | 45 languages | True, but GamePix's own language list has 10; the game picks the player's language itself. |
 | Map editor, replays, tutorial, JavaScript opponents | True for this build; left out for length. Candidates if GamePix offers a longer field after the game is created. |
 
+## Review history
+
+- **2026-11-28:** the owner uploaded the 0.11.9.1 GamePix zip; release submitted for review (see [web-portal-rollout](web-portal-rollout.md)).
+- **2026-11-29, about 18:15–18:35 UTC: replaced with 0.11.9.3.** The owner asked to pull the in-review build and update it. Submitted builds turn out not to be locked: the Submit for Review tab has a "Cancel review" button, which returns the release to draft ("Your game will go back to draft so you can fix it") and reopens the Build tab's upload. On the owner's "Yes, cancel and resubmit", Claude cancelled the review. The owner uploaded `glob2-0.11.9.3-gamepix.zip` (117 MB, browser-release run 46268057543), and it processed to a new version code. In the GamePix preview player the game loads with textured terrain and starts the first-visit lesson, and the SDK log shows Loading (to 100), Loaded and Game start. Claude replaced the release notes with 0.11.9.3 notes (memory use, terrain glitch fixes; links and online sign-in still hidden), left the description and controls unchanged, and submitted: "Game in review!". The cancellation gave up about a day of queue position.
+
 ## Open decisions and next steps
 
 1. **Ads on web portals.** The storefront copy says "No ads", but GamePix earns only from ads around and between plays. Either the portal copy stays silent on ads, as it does now, or the portals are reach-only. Showing GamePix ads between matches would also need a game hook. Owner decision.
@@ -239,4 +244,4 @@ Status: **approved by the owner** ("Approve and add") and **saved on GamePix**. 
 5. **How to Play copy.** Saved. The description also carries the controls; it could drop them to free characters for gameplay. Owner decision.
 6. **Icon and cover.** Uploaded and verified on 2026-11-26.
 7. **Build.** After the next release with #1932, either upload that release's zip or switch to a Game URL (see the proposal above). Re-test in the Testing Toolkit first.
-8. **Submission.** Third-party notes say a submitted build is locked until GamePix QA responds; this is unverified. Submit only a build that has passed the Testing Toolkit and includes #1932.
+8. **Submission.** 0.11.9.3 in review since 2026-11-29. A submitted build is not locked: "Cancel review" returns it to draft. Submit only a build that has passed the Testing Toolkit and includes #1932.
