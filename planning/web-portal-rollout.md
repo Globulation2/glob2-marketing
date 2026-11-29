@@ -17,11 +17,12 @@ Evidence levels used below: **prepared** (drafted locally), **saved** (stored on
 | Portal | State | Next step |
 |---|---|---|
 | Game Jolt | **Live** with release 0.11.903 (0.11.9.3) since 2026-11-29; textured terrain verified on gamejolt.net | Launch devlog post (awaiting approval) |
-| Newgrounds | Project 8315233 holds the 0.11.9.3 zip ("Ready to be Published", 2026-11-29); preview verified. The editor says the project is un-published from the game section | Publish (awaiting the user's go-ahead) |
-| CrazyGames | Developer portal set up; nothing submitted | Needs a build with portal mode and a first download under 50 MB |
+| Newgrounds | Published 2026-11-28, then un-published by Newgrounds for an unnamed terms violation; support emailed 2026-11-28, no reply yet. Project 8315233 holds the 0.11.9.3 zip ("Ready to be Published", preview verified 2026-11-29) | Do not republish until Newgrounds replies |
+| CrazyGames | 0.11.9.1 submitted 2026-11-28 (Basic Launch); **rejected** 2026-11-29 11:26 UTC: "The overall quality of the game does not yet meet the expectations of our platform" | Owner decision: resubmit or drop |
 | GameDistribution | Developer application submitted, awaiting approval | Game ID from the dashboard, then upload |
 | Yandex Games | Parked | Not accepting new developer applications; the full build is also over its 100 MB limit |
-| Poki | Not applied | Lite edition is ready (8 MB startup); needs a lite portal package, then apply |
+| Poki | Submit form filled 2026-11-28 with the hosted lite link (serves 0.11.9.3 since 2026-11-29 14:31 UTC); Submit is the owner's | Lite edition is ready (8 MB startup); needs a lite portal package, then apply |
+| GamePix | 0.11.9.1 release in review since 2026-11-28; the Build tab has no upload while in review | After the review: new release with the 0.11.9.3 zip |
 | Armor Games | Pitch email **prepared** as a draft, not sent | The user checks the generative-AI disclosure line and sends it |
 
 ## Build and packaging (glob2 repository)
@@ -213,6 +214,8 @@ The user uploaded the release run's standard `glob2-0.11.8.2-gamepix.zip` to my.
 Cause, from the glob2 code: `Application::mainMenu` asks whenever `Glob2UI::touchPresentation()` is true. That is `phonePresentationRequested()`, which equals `adaptedControls()` = touch input **or** the compact layout. Compact is chosen when the usable area is under 480 px tall, or narrower than 480 px plus the panel width. "Use desktop layout" turns touch off but cannot make the frame fit, so the layout stays compact and the prompt returns. Any portal that embeds the game below 480 px tall on desktop is affected. Fix: Globulation2/glob2#1941 (opened 2026-11-26) asks for the thumb side only on touch hosts. Verified in an 800×450 simulated-portal frame (mouse: straight to the compact main menu) and on the iPhone simulator (touch: still asked).
 
 **0.11.9.3 file, 2026-11-29.** The owner uploaded `glob2-0.11.9.3-newgrounds.zip` (117 MB, from browser-release run 46268057543). It replaced the 0.11.8.2 file. Embed 1280×720 and touchscreen friendly carried over, and the file reads "Ready to be Published". In Newgrounds' preview, the game loads to the main menu with textured terrain, the HD buildings and version 0.11.9.3. Publish Changes was not clicked. The editor shows "This project has been un-published from the game section", and an earlier note links portal/view/1064794, so the project may have been published once. Publishing waits for the owner.
+
+**Correction, 2026-11-29:** the project was published on 2026-11-28 and then un-published by Newgrounds (see the 0.11.9.1 section). Do not republish until Newgrounds replies.
 
 **Listing optimisation applied 2026-11-26** (entry BL8O73, from [portal listing copy](portal-listing-copy.md)):
 - Orientation changed from All to Landscape (GP-4).
