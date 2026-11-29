@@ -18,7 +18,7 @@ Evidence levels used below: **prepared** (drafted locally), **saved** (stored on
 |---|---|---|
 | Game Jolt | **Live** with release 0.11.903 (0.11.9.3) since 2026-11-29; textured terrain verified on gamejolt.net | Launch devlog post (awaiting approval) |
 | Newgrounds | Published 2026-11-28, then un-published by Newgrounds for an unnamed terms violation; support emailed 2026-11-28, no reply yet. Project 8315233 holds the 0.11.9.3 zip ("Ready to be Published", preview verified 2026-11-29) | Do not republish until Newgrounds replies |
-| CrazyGames | 0.11.9.1 submitted 2026-11-28 (Basic Launch); **rejected** 2026-11-29 11:26 UTC: "The overall quality of the game does not yet meet the expectations of our platform" | Owner decision: resubmit or drop |
+| CrazyGames | 0.11.9.1 submitted 2026-11-28 (Basic Launch); **rejected** 2026-11-29 11:26 UTC: "The overall quality of the game does not yet meet the expectations of our platform" | Owner (2026-11-29): leave it; resubmit only with a build that addresses the quality guidelines |
 | GameDistribution | Developer application submitted, awaiting approval | Game ID from the dashboard, then upload |
 | Yandex Games | Parked | Not accepting new developer applications; the full build is also over its 100 MB limit |
 | Poki | Submit form filled 2026-11-28 with the hosted lite link (serves 0.11.9.3 since 2026-11-29 14:31 UTC); Submit is the owner's | Lite edition is ready (8 MB startup); needs a lite portal package, then apply |
