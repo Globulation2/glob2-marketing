@@ -99,6 +99,8 @@ Bradley revised and published this [Indie Sunday post](https://www.reddit.com/r/
 >
 > We used generative AI to assist with some code and translations, generate some terrain tiles, and upscale some sprites. I also used AI to help edit this post.
 
+**Eligibility and precedent.** Moderators announced a minimum of 25 post karma and an account at least one month old, with developer flair for self-promotion. Verify eligibility before posting. Community examples include the [Space Haven 1.0 launch](https://www.reddit.com/r/BaseBuildingGames/comments/1tc306q/), [Beyond Stranded](https://www.reddit.com/r/BaseBuildingGames/comments/1wsnchw/), and [Power Network Tycoon](https://www.reddit.com/r/BaseBuildingGames/comments/1w174td/). [Moderator announcement](https://www.reddit.com/r/BaseBuildingGames/comments/1vzphr2/) · [Top posts of the year](https://www.reddit.com/r/BaseBuildingGames/top/?t=year)
+
 ## r/IndieGaming
 
 **Format.** Use the approved strategic-view screenshot and include the explanatory text and disclosure in the submission body. A text post with the image inserted is a fallback if the image composer lacks room for both. A later native clip can replace it if verified. Check that the account is at least one week old, has a real posting history, and has not submitted to the subreddit in the preceding two weeks. Use the official landing page and omit raw download files, link shorteners, mobile links and livestreams. Disclose specific generative AI assistance in development and promotion in the submission. Recheck eligibility if reliance on generative AI is substantial, given the subreddit’s exclusion for games that heavily utilize or rely on it. [Community rules](https://www.reddit.com/r/IndieGaming/)
