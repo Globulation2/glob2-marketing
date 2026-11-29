@@ -28,19 +28,32 @@ Reviewed November 23, 2026 against the public subreddit rules, current desktop r
 
 **Title**
 
-> Globulation 2 - [verified developer name] - Free open-source RTS remaster with autonomous units
+> Globulation 2 - Bradley Arsenault - A free colony RTS where units choose their own jobs
 
 **Draft**
 
-> I’m [name], one of the developers maintaining Globulation 2. It’s a free, open-source RTS that first appeared in 2004. We’ve updated it for modern Linux, Windows and macOS systems, rebuilt the graphics in HD and brought online multiplayer up to date with casual rooms, ranked matches and match history.
+> I’m Bradley, one of the developers of Globulation 2. I started working on it as a teenager, writing an AI opponent called Nicowar. It’s the game I learned C++ on, and I came back years later to help remaster it.
 >
-> This is Hedgerow Country about 18 minutes into a match between two computer opponents. Red and cyan warriors converge around a cluster of colony buildings. In a match you can mark where you want warriors to go, then turn back to food or construction while the globs work out how to get there.
+> The matches are fast. You decide what your colony needs and where to fight, and your globs figure out how to get the work done. I can drop an attack flag and go back to keeping the colony fed while my warriors find their own way there.
 >
-> [Watch the 22-second Hedgerow Country battle, captured on macOS in 0.11.7.0](https://storage.googleapis.com/glob2-website-public/campaign-media/reddit/v1/hedgerow-country-battle-d8838a88.mp4)
+> [Watch the 30-second gameplay trailer](https://www.youtube.com/watch?v=ePjCwY8fryc)
 >
-> Start with Tutorial if you’re new, then try a generated map against a computer opponent or join an online match. If you remember the original, you’ll recognize the unit animations. We re-rendered them in HD from the original Blender rigs.
+> When I reopened Glob, it still defaulted to an 800×600 window. The remaster has HD graphics, new map generators, and rebuilt online multiplayer with casual and ranked matches. The part I keep coming back for is the same one I loved as a teenager: trying to grow a colony fast enough to put pressure on my opponent without running out of food.
 >
-> [Desktop downloads](https://glob2.online/downloads/) · [Release notes and source](https://github.com/Globulation2/glob2/releases/tag/v0.11.7.0)
+> It’s free and open source on Linux, Windows, and macOS. [Download the game](https://glob2.online/downloads/) · [Source code](https://github.com/Globulation2/glob2)
+>
+> We used generative AI to help with some code and translations, generate some terrain tiles, and upscale some sprites. I also used AI to help edit this post.
+
+**Review notes, November 29, 2026.** The history-led draft opened with the 800×600 window and restoration. The gameplay-led draft opened with attack flags and autonomous workers. The combined draft keeps the gameplay hook in the title, establishes Bradley’s connection in the first paragraph, and moves the modernization story below the gameplay trailer. The second review verified Nicowar’s authorship, desktop availability, the gameplay example and trailer, and expanded the disclosure to include translations.
+
+| Indie Sunday example | Observed score | What the draft borrows |
+| --- | ---: | --- |
+| [We Who Are About To Die](https://www.reddit.com/r/Games/comments/yu5rqa/) | 2,082 | A distinctive mechanic in the title, a personal developer introduction, and early footage |
+| [Super Dungeon Maker](https://www.reddit.com/r/Games/comments/srheul/) | 1,677 | A title players can understand quickly and a direct trailer link |
+| [Cyber Knights: Flashpoint](https://www.reddit.com/r/Games/comments/1ps8hjo/) | 311 | A concrete example of the decision the player makes |
+| [Open Hexagon](https://www.reddit.com/r/Games/comments/qyz3t6/) | — | A separate source-code link and gameplay-first framing for an open-source release |
+
+Scores are snapshots. Seven visible top-all-time Indie Sunday results linked to YouTube, including two posts for one game. The selected YouTube trailer shows combat, building, and harvesting. Check posting eligibility and the 60-day window at submission time. [Current Indie Sunday guidelines](https://www.reddit.com/r/Games/comments/1y866iv/)
 
 ## r/IndieGaming
 
