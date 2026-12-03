@@ -316,6 +316,8 @@ Developer application submitted on 2026-11-26; awaiting approval. Once approved,
 
 Claude set the release-mirror variable `GLOB2_GAMEDISTRIBUTION_GAME_ID` to the game ID and dispatched browser-release for `v0.11.9.3` with `publish=false` (run 47017668952), so only the portal zips are rebuilt and the live browser build is untouched. Next: the owner drags `glob2-0.11.9.3-gamedistribution.zip` and the five images into the dashboard (the browser pane cannot open a file picker), a pre-roll must play to completion in the Upload-tab iframe, then Request Activation.
 
+**Images uploaded, 2026-12-02 21:18.** The owner dragged in all five images from [portal art](../assets/portal-art/gamedistribution/). Claude checked them on the Assets tab after a reload: each is served from GameDistribution's asset store at its stated size (512×384, 512×512, 200×120, 1280×720, 1280×550), and the 512×384 is the listing thumbnail.
+
 ## Yandex Games
 
 Parked on 2026-11-26. The Yandex account was completed, but the Games console is not accepting new developer applications. The full build is also over Yandex's 100 MB unpacked limit, so it would need the small download build in any case.
