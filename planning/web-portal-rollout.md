@@ -318,6 +318,8 @@ Claude set the release-mirror variable `GLOB2_GAMEDISTRIBUTION_GAME_ID` to the g
 
 **Images uploaded, 2026-12-02 21:18.** The owner dragged in all five images from [portal art](../assets/portal-art/gamedistribution/). Claude checked them on the Assets tab after a reload: each is served from GameDistribution's asset store at its stated size (512×384, 512×512, 200×120, 1280×720, 1280×550), and the 512×384 is the listing thumbnail.
 
+**Build uploaded and SDK verified, 2026-12-02 22:06–22:08.** Rebuild run 47017668952 succeeded; its `glob2-0.11.9.3-gamedistribution.zip` (123.1 MB, 540 files, 207.6 MB unpacked) carries `GD_OPTIONS={gameId:"ebee2cda17bf4806b440ed4d21c966ad"}` with no debug flag. The owner dragged it into the Upload tab ("Game uploaded."). In the Upload-tab test frame the game loaded to the first-visit lesson. Claude's first click on the map started the pre-roll (GameDistribution's test "Inline Skippable 8 Seconds" video), which played to the end without skipping; the game then resumed and its clock had advanced only a few seconds over the ad. The dashboard then showed SDK: Yes, every checklist step through "Implement and test the SDK" COMPLETE, and Request Activation enabled. Rewarded ads are not implemented (optional). Status: Draft, waiting for the owner's go-ahead to request activation.
+
 ## Yandex Games
 
 Parked on 2026-11-26. The Yandex account was completed, but the Games console is not accepting new developer applications. The full build is also over Yandex's 100 MB unpacked limit, so it would need the small download build in any case.
