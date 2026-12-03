@@ -19,7 +19,7 @@ Evidence levels used below: **prepared** (drafted locally), **saved** (stored on
 | Game Jolt | **Live** with release 0.11.903 (0.11.9.3) since 2026-11-29; textured terrain verified on gamejolt.net | Launch devlog post (awaiting approval) |
 | Newgrounds | Published 2026-11-28, then un-published by Newgrounds for an unnamed terms violation; support emailed 2026-11-28, no reply yet. Project 8315233 holds the 0.11.9.3 zip ("Ready to be Published", preview verified 2026-11-29) | Do not republish until Newgrounds replies |
 | CrazyGames | 0.11.9.1 (lite) **rejected** 2026-11-29 11:26 UTC for overall quality. No resubmission for now; asked CrazyGames which part fell short (email 2026-11-29) | Read their reply, then decide whether a new submission with the full build is worth it |
-| GameDistribution | Developer application submitted, awaiting approval | Game ID from the dashboard, then upload |
+| GameDistribution | Game entry 82030 created 2026-12-02 (draft); game ID set on the release mirror; portal rebuild of 0.11.9.3 running | Upload the rebuilt zip and the five images, watch the pre-roll in the Upload-tab iframe, request activation |
 | Yandex Games | Parked | Not accepting new developer applications; the full build is also over its 100 MB limit |
 | Poki | Submit form filled 2026-11-28 with the hosted lite link (serves 0.11.9.3 since 2026-11-29 14:31 UTC); Submit is the owner's | Lite edition is ready (8 MB startup); needs a lite portal package, then apply |
 | GamePix | 0.11.9.1 review cancelled 2026-11-29 at the owner's request; 0.11.9.3 uploaded, preview verified and submitted for review the same day | Publish when approved |
@@ -306,6 +306,16 @@ Developer portal set up on 2026-11-26. Target is Basic Launch. Two blockers:
 
 Developer application submitted on 2026-11-26; awaiting approval. Once approved, the dashboard gives a Game ID, which goes into the glob2 repository variable `GLOB2_GAMEDISTRIBUTION_GAME_ID` (it still holds a placeholder). Also needs a tag that contains #1927.
 
+**Game entry created, 2026-12-02.** The owner signed in to developer.gamedistribution.com (Azerion Connect). The owner decided to allow portal ads on GameDistribution ("Yes, allow ads"), which settles the ads question for this portal. On the owner's "Yes, save it" after reviewing every field, Claude created the draft game:
+
+- Dashboard ID 82030 (`developer.gamedistribution.com/games/82030`). SDK game ID `ebee2cda17bf4806b440ed4d21c966ad`. Revision (pre-approval) URL `https://revision.gamedistribution.com/ebee2cda17bf4806b440ed4d21c966ad/`.
+- Fields: the GameDistribution copy in [portal listing copy](portal-listing-copy.md#gamedistribution) (title, 351-character description, 140-character instructions), HTML5 / Javascript, 1280×720, genre Strategy, tags real-time-strategy, singleplayer, building, war (GameDistribution has no `strategy` tag), audience Male and Female, age groups Teens to Seniors, 44 languages (Filipino entered as Tagalog; Portuguese covers Brazil), No Blood on, Child Friendly off, HTTPS Ready on, Compatibility DesktopOnly.
+- New text, written in the session and approved with the rest: Key game features (265 of 300 characters): "Real-time colony strategy: set priorities and your globs do the work. 23 handmade maps plus random maps from 67 landscapes. 8 computer opponents, easy to hard. Up to 16 colonies per match. 10-lesson tutorial. Map editor. Save and watch replays. No in-app purchases."
+- The first save dropped Sub Type; it was set to Javascript again and saved, and checked after a reload.
+- Upload tab limits: 500 MB zip, `index.html` at the root. Assets tab: 512×384, 512×512 and 200×120 required, 1280×720 and 1280×550 optional, JPEG only. All five are in [portal art](../assets/portal-art/gamedistribution/).
+
+Claude set the release-mirror variable `GLOB2_GAMEDISTRIBUTION_GAME_ID` to the game ID and dispatched browser-release for `v0.11.9.3` with `publish=false` (run 47017668952), so only the portal zips are rebuilt and the live browser build is untouched. Next: the owner drags `glob2-0.11.9.3-gamedistribution.zip` and the five images into the dashboard (the browser pane cannot open a file picker), a pre-roll must play to completion in the Upload-tab iframe, then Request Activation.
+
 ## Yandex Games
 
 Parked on 2026-11-26. The Yandex account was completed, but the Games console is not accepting new developer applications. The full build is also over Yandex's 100 MB unpacked limit, so it would need the small download build in any case.
@@ -379,7 +389,7 @@ Listing research for every portal (2026-11-26, commit 1f95e7b): see the `analysi
 - **Ads are now blocking for three portals.** Poki requires its ad calls. GameDistribution's SDK expects a pre-roll and mid-rolls. Yandex rule 1.12 requires ads or in-app purchases. CrazyGames shows no ads in Basic Launch but needs SDK ads for Full Launch. This sharpens the "No ads" decision below.
 - **Newgrounds content rating:** T, as currently set (recommended), or E.
 - **Newgrounds build:** standard, as currently set (recommended), or lite.
-- **GameDistribution build:** standard or lite (no size limit found).
+- **GameDistribution build:** standard, as packaged by the release (the upload limit is 500 MB).
 - **Lite copy:** never claim campaigns (claims R5: none ship). Check whether "8 computer opponents" holds in lite, which drops the JavaScript AIs.
 
 - **Ads:** storefront-v2 copy says "No ads". CrazyGames, GameDistribution, Yandex and Poki run their own ads around or inside games, so the claim needs scoping per portal before those listings go live. See [storefront v2 claims](../facts/storefront-claims.md).
