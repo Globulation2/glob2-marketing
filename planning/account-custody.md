@@ -1,0 +1,36 @@
+# Shared custody of platform accounts
+
+[Planning index](README.md) · [Task ledger](tasks.md)
+
+Goal: no store, portal or hosting account depends on a single person. Long-standing maintainers who already share the GitHub organization should also hold admin or caretaker access to the platform accounts, so the project can still ship, answer reviews and recover listings if any one of us becomes unavailable.
+
+## Request sent — 2026-12-10
+
+On the owner's instruction, an email titled "Shared custody of our store and platform accounts" went to the glob2-devel mailing list on 2026-12-10, CC'ing Stéphane Magnenat (GitHub `stephanemagnenat`), Leo Wandersleb (`Giszmo`) and Kyle Lutze (`kylelutze`). It was sent from the owner's genixpro Gmail account, not the bradley.allen.arsenault address used for earlier glob2-devel posts, so the list may hold it for moderation. Gmail message ID `1a260a2bc7fb7b02`.
+
+The email asks each of the three whether they are willing to be added as admin or caretaker on these accounts. It asks them to reply off-list with the email address their invites should go to.
+
+- Apple App Store Connect (iOS/iPadOS and Mac)
+- Google Play Console
+- Microsoft Partner Center (product `9PH4FCRMX19F`)
+- Epic Games Store (Epic Developer Portal)
+- Amazon Appstore
+- Snap Store
+- itch.io
+- Game Jolt, Newgrounds, GamePix, CrazyGames
+- GOG, once the application is accepted
+- Google Cloud (GCP) project hosting the online multiplayer servers
+
+The email also asks them to give the owner full admin (owner role) on the Globulation2 GitHub org. On 2026-12-10 the owner's role there was `member`. The org's members were genixpro, Giszmo, kylelutze and stephanemagnenat. The `powerdevs` team had Giszmo, stephanemagnenat and genixpro; Kyle was not on it.
+
+The email did not cover Steam, Flathub, F-Droid or the social accounts (YouTube, Twitch).
+
+## Status
+
+| Person | Platform custody | GitHub owner role for Bradley | Invite email |
+| --- | --- | --- | --- |
+| Stéphane Magnenat | Awaiting reply | Awaiting reply | — |
+| Leo Wandersleb | Awaiting reply | Awaiting reply | — |
+| Kyle Lutze | Awaiting reply | Awaiting reply | — |
+
+Do not write the invite addresses into this public repository. Record only which accounts each person has been invited to and has accepted.

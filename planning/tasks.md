@@ -112,6 +112,7 @@ Browser game portals host the HTML5 build on their own sites. Each portal has it
 | MKT-076 | Launch Globulation 2 on Yandex Games | Parked | [Web portal rollout](web-portal-rollout.md#yandex-games). New developer applications closed; full build over the 100 MB limit. |
 | MKT-077 | Apply to Poki | Waiting | [Web portal rollout](web-portal-rollout.md#poki). Waits on the small download build (merged 2026-11-26, build pending) passing Poki's limits and Inspector. |
 | MKT-078 | Pitch Globulation 2 to Armor Games | Prepared | [Web portal rollout](web-portal-rollout.md#armor-games). Pitch drafted in Gmail; the user checks the generative-AI disclosure line and sends it. |
+| MKT-079 | Add co-maintainers as admins on platform accounts; get org owner on GitHub | Awaiting replies | [Account custody](account-custody.md). Request emailed to glob2-devel and the three maintainers on 2026-12-10. |
 
 ## Deferred decisions
 
