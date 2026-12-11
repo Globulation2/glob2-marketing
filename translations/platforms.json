@@ -1462,7 +1462,7 @@
         "en": "en"
       },
       "switches": {
-        "ai_coplay": true,
+        "ai_coplay": false,
         "online_play": true
       },
       "bullet_prefix": "- ",
