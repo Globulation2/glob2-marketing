@@ -264,3 +264,14 @@ Append dated entries below, oldest first. One entry per event: date, store or wo
   - Game Jolt is live with 0.11.9.3. Online play is hidden there, so the build is unaffected by the cutover. The 0.11.9.6 zip (123 MB) exceeds the 10 MB Chrome upload cap and needs the owner's drag-and-drop.
   - GamePix and GameDistribution reviews of 0.11.9.3 were left untouched, to keep their queue positions.
   - Steam and GOG are still in onboarding.
+- **2026-12-12 — openSUSE Tumbleweed 0.11.9.6 RPM published, about 23:30 UTC 2026-12-11 to 04:00 UTC 2026-12-12.** Done under the owner's standing instruction to finish the rollout without stopping for approvals.
+  - **OBS project changes in `home:genixpro:branches:games`:** Tumbleweed x86-64 had been blocked about 22 hours behind the `games` project's SDL3_net rebuild queue. The project's `openSUSE_Tumbleweed` repository path was changed from `games/openSUSE_Tumbleweed` to `openSUSE:Tumbleweed/standard`, and the build started at once. Direct downloads from the OBS API kept dropping mid-file. Publishing was enabled for the `openSUSE_Tumbleweed` repository only, so the RPM is also on download.opensuse.org under `home:/genixpro:/branches:/games`. The old metadata was saved before both changes.
+  - **Build:** 0.11.9.6-9.2 (revision 6, expanded `2bc37397…`).
+  - **Verified** offline in an x86-64 Tumbleweed container:
+    - Signature OK with key `1ED2 B358 … 3E1C A80E`.
+    - It upgraded openSUSE's own globulation2 0.11.7.0-1.1; the openSUSE Games request was accepted, so that is now the distro package.
+    - `rpm -V` clean, 128-tick checksum `1cea58cc`, profile kept after removal.
+  - **Published:**
+    - The RPM to `gs://glob2-website-public/downloads/linux-opensuse-v0.11.9.6/` (SHA-256 `8059cfd8…a1a0`).
+    - GitHub release [linux-opensuse-v0.11.9.6](https://github.com/Globulation2/glob2/releases/tag/linux-opensuse-v0.11.9.6), with the key, the revision-6 packaging and SHA256SUMS.
+    - Website [glob2-online-website#100](https://github.com/Globulation2/glob2-online-website/pull/100) points the Tumbleweed download at it. Every Linux distro package on /downloads is now 0.11.9.6.
