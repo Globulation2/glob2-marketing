@@ -190,7 +190,7 @@ Counted from the `v0.11.7.0` tree and cross-checked against the installed build.
 | Microsoft Store | Free; `HasAddOns: false`; ESRB E (Mild Fantasy Violence, Users Interact), PEGI 3, IARC 3, USK 6; declares single-player and online multiplayer 2–16; capabilities `internetClient`, `runFullTrust` | Package version is not in the public catalogue response |
 | Amazon Appstore | Guide: price Free, DRM off, privacy questionnaire "based on the actual network and account behavior". Policy for this edition: "It has no ads, analytics, or in-app purchases" | Submitted answers are not recorded in the repositories |
 | Snap / AppStream | Licence GPL-3.0-or-later. AppStream `content_rating` is an empty OARS 1.1 element, which declares "none" for every category, including in-app purchases, but also for cartoon violence and online chat | The empty OARS element understates combat and chat. Outside this revamp |
-| Epic | Free base offer; IARC ratings present; Saudi Arabia and Taiwan excluded | Not live |
+| Epic | Free base offer; IARC certificate `2109cce8…4037` revised 2026-12-18 after IARC found "mild violence not previously disclosed": ESRB E (Mild Fantasy Violence), USK 6 (Comic Violence), ACB G (Very Mild Violence, Online Interactivity and Chat), RARS (Violence); Users Interact. Saudi Arabia and Taiwan excluded | Not live |
 
 ## 7. Allowed and banned wording per store
 
