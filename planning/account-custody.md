@@ -25,6 +25,12 @@ The email also asks them to give the owner full admin (owner role) on the Globul
 
 The email did not cover Steam, Flathub, F-Droid or the social accounts (YouTube, Twitch).
 
+## Nudge sent — 2026-12-23
+
+No replies had arrived by 2026-12-23 (Gmail, excluding spam, and the public glob2-devel archive), and the owner's GitHub org role was still `member`. On the owner's instruction, a short nudge went out on the same thread, to glob2-devel with the same three people CC'd. It asks whether they would be backup admin on even one or two accounts, and whether an org owner could make genixpro an owner. Gmail message ID `1a2a39d8b32a9b0d`.
+
+Correction to the entry above: Gmail shows the 2026-12-10 email was sent from the bradley.allen.arsenault address, and it appears in the public list archive, so it was not held for moderation.
+
 ## Status
 
 | Person | Platform custody | GitHub owner role for Bradley | Invite email |
