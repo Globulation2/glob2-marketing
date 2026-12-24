@@ -434,11 +434,11 @@ Read only, at the owner's request ("verify if glob2online.com was successfully t
 - Ratings and Twitch feed jobs ran successfully against the moved bucket with the new accounts (runs 51508780350, 51508784280).
 - NameCheap: `glob2.online` name servers changed to `ns-cloud-b1`–`b4` after the owner signed in (about 04:55 UTC; WHOIS shows the new set).
 - New Google sign-in client created in `globulation2` after the owner agreed to Google's API Services User Data Policy ("I agree"): web client "Globulation 2 Online" with the old client's four origins and two redirect URIs, branding links to the home, privacy and terms pages, published to production. Its public client ID is stored as secret `GLOB2_GOOGLE_OAUTH_CLIENT_ID`.
+- Server switched to the new sign-in client at 05:03 UTC: the owner stored the secret in Secret Manager, and `deploy/configure-signin.py` wrote it and the client ID to the server and restarted the API and worker (config backups kept beside the files). `/auth/google/start` now redirects with the new client ID and Google shows its sign-in page rather than an error; a full sign-in by a person is not yet confirmed.
 
 **Open:**
 
 - **Website publishing to the new Hosting site is refused.** Run 51504636478 failed at "create version" with 403. The deploy account holds the same two custom roles as in the old project, can read the site, create channels and create releases, but not versions; the owner account can. Unresolved. Until fixed, the public site keeps serving the last release from the old site `glob2-website-personal-20261027`, and new website changes cannot be published. The four website custom domains have therefore not moved.
-- New Google sign-in client secret: the owner must copy it from the creation dialog into Secret Manager (`GLOB2_GOOGLE_OAUTH_CLIENT_SECRET` in `globulation2`); the server still uses the old project's client until then.
 - Google Analytics refused to add `glob2-analytics-reader@globulation2…` ("doesn't match a Google Account"), three attempts over 40 minutes. The old reader still has access.
 - Server deploy through the new project: run 51511001914 dispatched about 04:40 UTC after the owner allowed it; result not yet recorded.
 - Request-log export (see [website analytics](website-analytics.md#request-logging-turned-on--2026-12-24)) is configured on the old site only; it needs turning on for the new site once the domains move.
