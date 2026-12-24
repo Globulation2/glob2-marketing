@@ -84,3 +84,12 @@ Question from the owner: how much traffic does not accept analytics, and what is
 - **Compare:** GA4 recorded 74 consenting sessions in about a month.
 
 Next step if wanted (owner decision, not done): link Firebase Hosting to Cloud Logging, which records every request (path, referrer, user agent, country) without cookies; the privacy policy would need a matching line.
+
+## Request logging turned on — 2026-12-24
+
+**Approval:** after reviewing what the logs contain, the owner said "Turn it on". **Done (about 01:10 UTC, Firebase console, owner's signed-in Chrome session):** linked the Cloud Logging integration on the hosting project and set Hosting to export **1 of 5 sites**, `glob2-website-personal-20261027` (glob2.online, glob2online.com and the web.app domain). The project's four unrelated sites were deselected; App Hosting and Crashlytics have nothing to export. The console's setup step states that exported data falls under the Cloud Logging terms.
+
+- **What is recorded per request:** full URL, status, response size, cache hit, referrer, user agent, client IP, and `remoteIpCountry` / `remoteIpCity`. No cookies; applies to every visitor.
+- **Limits:** 30-day retention by default; 50 GiB of log processing per month at no cost; entries can be delayed or occasionally dropped; no built-in sessions or unique visitors.
+- **Query:** `gcloud logging read 'resource.type="firebase_domain"' --project <hosting project>`.
+- **Open:** the privacy policy says hosting providers "may process" IP addresses and browser headers, but not that we keep request logs. A line was drafted for `docs/mobile/privacy-policy.md` in the game repository (the website copy is synced from it); not yet applied.
