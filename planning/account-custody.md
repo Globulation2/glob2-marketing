@@ -35,12 +35,21 @@ Correction to the entry above: Gmail shows the 2026-12-10 email was sent from th
 
 On the owner's instruction, a private reply asked Kyle which address to use for each platform's invite and to have two-factor authentication on. It said Google Play, Microsoft, Epic and Apple would come first and the rest later. No invites have been sent. Gmail message ID `1a2a5ae5e6f9d678`.
 
+## First access for Kyle — 2026-12-24
+
+The owner asked in chat to invite Kyle's known contact address "everywhere we can", and said Kyle can choose another one later.
+
+- **Google Play Console:** invite sent; a fresh load of Users and permissions shows "Invite sent". Access covers only Globulation 2 (`org.globulation2.glob2`): view app information and quality, release to production and testing tracks, manage testers, store presence, reply to reviews, policy declarations and deep links. Not granted: account admin, app admin (which can invite others), financial data, orders, draft apps, any account-wide permission.
+- **Google Cloud, project `globulation2`:** `roles/viewer` (read-only) added and read back from the IAM policy. No owner, billing or deploy rights.
+- **Microsoft Partner Center:** not invited. User management requires the owner to sign in with a Microsoft Entra ID account.
+- **Epic, Apple, Amazon, Snap Store, itch.io, Game Jolt, Newgrounds, GamePix, CrazyGames:** not invited. None was signed in in the built-in browser. Which of them allow a second user has not been checked.
+
 ## Status
 
 | Person | Platform custody | GitHub owner role for Bradley | Invite email |
 | --- | --- | --- | --- |
 | Stéphane Magnenat | Awaiting reply | Awaiting reply | — |
 | Leo Wandersleb | Awaiting reply | Awaiting reply | — |
-| Kyle Lutze | **Agreed** 2026-12-23 ("sure"); no invites sent yet | "That's up to Stéphane" | Asked 2026-12-23 |
+| Kyle Lutze | Agreed 2026-12-23. **Google Play:** invited 2026-12-24, not yet accepted. **Google Cloud:** Viewer since 2026-12-24. Other platforms: not invited yet | "That's up to Stéphane" | Using the known contact address unless Kyle gives another |
 
 Do not write the invite addresses into this public repository. Record only which accounts each person has been invited to and has accepted.
