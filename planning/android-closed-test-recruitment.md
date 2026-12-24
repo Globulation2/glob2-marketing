@@ -28,9 +28,9 @@ The signup form drew **0 responses** in the five weeks after 2026-11-19, so on 2
 
 **Downloads button, 2026-12-24:** [glob2-online-website#107](https://github.com/Globulation2/glob2-online-website/pull/107) replaced the small text link on the downloads page with a primary button under the Android heading ("Get it on Google Play: join the test in 3 steps →"); direct downloads became the secondary button. The user reviewed the rendered card locally before it shipped. Merged (`4351e18`), deployed, and the button was found in the live downloads page.
 
-**Known gap while the review is pending:** someone who joins the group but is not on the old email list may be unable to finish step 2 until Google approves the tester-source change. The page tells them to wait and retry.
+**Review outcome, 2026-12-24:** submission 17 ("Closed testing - Alpha", submitted 9:51 AM displayed local time) shows **Published** in Submission activity the same day, and Publishing overview reads "Last published on December 24, 2026" with no changes in review. The Testers tab shows the group address under Google Groups. The dashboard still reads **3 testers currently opted-in**, so the existing opt-ins carried over. The earlier gap for new group members is closed.
 
-**Next:** check the Play review daily; when approved, verify the saved tester setting and the opted-in count, and confirm a fresh account can complete all three steps. Existing Discord and Facebook posts still ask for a DM and have not been updated. The signup form remains published but is no longer linked from the website.
+**Next:** confirm a fresh account can complete all three steps, which also checks the "Join group" wording in step 1. Existing Discord and Facebook posts still ask for a DM and have not been updated. The signup form remains published but is no longer linked from the website.
 
 ## Requirement and starting evidence
 
@@ -181,7 +181,7 @@ Avoid committing email addresses, handles, group membership, private messages or
 | Publish Facebook profile post | Published; fresh reload verified | [Published post](https://www.facebook.com/brad.arsenault.211964/posts/pfbid02QXZxxTuG9DtNRD1N3HsJBv4huwQ8f18LrQqKFH9CrFtYvdSjMZs3cADaX34NYksTl), existing Public audience retained; no boost/story/groups or measured reach. |
 | Send Facebook personal invitations | 2 Messenger invitations sent and verified | Sent-message receipts and empty composers in matched existing conversations, 1:51 PM and 1:52 PM displayed local time; included in fourteen direct invitations. Recipient identities remain private. |
 | Correct onboarding for iPhone interest | Earlier Android follow-up Delivered; correction not sent | Reinspection found already-stated iPhone use, so Android instructions were inappropriate. Correction authorized but unsent: unstable composer input prevented exact-text verification. No Android eligibility admission, opt-in or installation verified. |
-| Self-serve joining via Google Group | Group created and nine listed testers added 2026-12-24; Play tester-source change **in review**; website walkthrough live 2026-12-24 | See [self-serve joining](#self-serve-joining-through-a-google-group--2026-12-24). Next: approval check, then a fresh-account run of all three steps. |
+| Self-serve joining via Google Group | Group created and nine listed testers added 2026-12-24; Play tester-source change **published 2026-12-24**; website walkthrough live 2026-12-24 | See [self-serve joining](#self-serve-joining-through-a-google-group--2026-12-24). Next: a fresh-account run of all three steps. |
 | Reach 20 real opted-ins | In progress: 3 opted in on 2026-12-24 | Planning target only; dated aggregate console checks needed. |
 | Maintain qualifying cohort and collect feedback | Not started | At least 12 continuously opted in for 14 days; actual useful participation evidence. |
 | Apply for production access | Blocked by current recorded gate | Confirm eligibility and answer recruitment/testing/readiness questions honestly. |
