@@ -62,7 +62,7 @@ On the owner's instruction, a private email told Kyle which invites to expect (G
 
 ## Apple App Store Connect invite — 2026-12-24
 
-After the owner signed in, Kyle was invited with the roles Developer and Marketing, limited to Globulation 2 (the only app). App Store Connect confirmed the invitation was sent. These roles can upload builds and edit the listing, but cannot submit app versions for review, manage users or see finance. App Manager can submit versions but also includes "Manage users and roles", so it was not used; the owner can raise the role later. This invite went out after the email to Kyle, which does not mention it.
+After the owner signed in, Kyle was invited with the roles Developer and Marketing, limited to Globulation 2 (the only app). App Store Connect confirmed the invitation was sent. These roles can upload builds and edit the listing, but cannot submit app versions for review, manage users or see finance. App Manager can submit versions but also includes "Manage users and roles", so it was not used; the owner can raise the role later. The first email to Kyle did not mention this invite, so a short follow-up on the same thread did (Gmail message ID `1a2a8ff6c4d15e02`).
 
 ## Status
 
