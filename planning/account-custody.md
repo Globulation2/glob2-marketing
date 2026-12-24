@@ -60,12 +60,16 @@ The owner approved using their Chrome for the remaining invites. This updates th
 
 On the owner's instruction, a private email told Kyle which invites to expect (Google Play, Epic, Amazon, Snap Store), that Epic's expires 2026-12-31, and that Google Cloud view access is active. It offered to switch addresses and asked for Kyle's itch.io, Game Jolt and Newgrounds usernames. Gmail message ID `1a2a8bff1a67f0ae`.
 
+## Apple App Store Connect invite — 2026-12-24
+
+After the owner signed in, Kyle was invited with the roles Developer and Marketing, limited to Globulation 2 (the only app). App Store Connect confirmed the invitation was sent. These roles can upload builds and edit the listing, but cannot submit app versions for review, manage users or see finance. App Manager can submit versions but also includes "Manage users and roles", so it was not used; the owner can raise the role later. This invite went out after the email to Kyle, which does not mention it.
+
 ## Status
 
 | Person | Platform custody | GitHub owner role for Bradley | Invite email |
 | --- | --- | --- | --- |
 | Stéphane Magnenat | Awaiting reply | Awaiting reply | — |
 | Leo Wandersleb | Awaiting reply | Awaiting reply | — |
-| Kyle Lutze | Agreed 2026-12-23. **Invited 2026-12-24, not yet accepted:** Google Play, Epic (expires 2026-12-31), Amazon, Snap Store. **Active:** Google Cloud Viewer. **Open:** Apple, Microsoft, itch.io, Game Jolt, Newgrounds, GamePix, CrazyGames | "That's up to Stéphane" | Using the known contact address unless Kyle gives another |
+| Kyle Lutze | Agreed 2026-12-23. **Invited 2026-12-24, not yet accepted:** Google Play, Epic (expires 2026-12-31), Amazon, Snap Store, Apple. **Active:** Google Cloud Viewer. **Open:** Microsoft, itch.io, Game Jolt, Newgrounds, GamePix, CrazyGames | "That's up to Stéphane" | Using the known contact address unless Kyle gives another |
 
 Do not write the invite addresses into this public repository. Record only which accounts each person has been invited to and has accepted.
