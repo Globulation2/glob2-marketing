@@ -56,6 +56,10 @@ The owner approved using their Chrome for the remaining invites. This updates th
 - **Apple App Store Connect:** not signed in, so not invited.
 - **Microsoft Partner Center:** the Tenants page lists no associated Microsoft Entra tenant, and user management requires one. The owner would have to create or associate one.
 
+## Kyle told about the invites — 2026-12-24
+
+On the owner's instruction, a private email told Kyle which invites to expect (Google Play, Epic, Amazon, Snap Store), that Epic's expires 2026-12-31, and that Google Cloud view access is active. It offered to switch addresses and asked for Kyle's itch.io, Game Jolt and Newgrounds usernames. Gmail message ID `1a2a8bff1a67f0ae`.
+
 ## Status
 
 | Person | Platform custody | GitHub owner role for Bradley | Invite email |
