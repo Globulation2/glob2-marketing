@@ -44,12 +44,24 @@ The owner asked in chat to invite Kyle's known contact address "everywhere we ca
 - **Microsoft Partner Center:** not invited. User management requires the owner to sign in with a Microsoft Entra ID account.
 - **Epic, Apple, Amazon, Snap Store, itch.io, Game Jolt, Newgrounds, GamePix, CrazyGames:** not invited. None was signed in in the built-in browser. Which of them allow a second user has not been checked.
 
+## Remaining consoles, in the owner's Chrome — 2026-12-24
+
+The owner approved using their Chrome for the remaining invites. This updates the entry above.
+
+- **Epic Developer Portal:** invited with the role Store Self-Publishing, limited to the product Globulation 2. Listed under Pending Invites; expires 2026-12-31.
+- **Amazon Appstore:** invited with the role Developer (can submit and change app files; no payments, user management or listing text). Status Pending. The account holds only Globulation 2.
+- **Snap Store:** invited as collaborator on the `globulation2` snap; "Invites successfully sent to all recipients". Snap has no narrower role on that page. The page on snapcraft.io was blank, so this used dashboard.snapcraft.io.
+- **itch.io, Game Jolt, Newgrounds:** not invited; each needs Kyle's username on that site. An itch.io admin gets full access to the game, including editing its admins. Game Jolt's Full Collaborator can change everything but not add collaborators.
+- **GamePix, CrazyGames:** no option to add a second user was found on the account or profile pages.
+- **Apple App Store Connect:** not signed in, so not invited.
+- **Microsoft Partner Center:** the Tenants page lists no associated Microsoft Entra tenant, and user management requires one. The owner would have to create or associate one.
+
 ## Status
 
 | Person | Platform custody | GitHub owner role for Bradley | Invite email |
 | --- | --- | --- | --- |
 | Stéphane Magnenat | Awaiting reply | Awaiting reply | — |
 | Leo Wandersleb | Awaiting reply | Awaiting reply | — |
-| Kyle Lutze | Agreed 2026-12-23. **Google Play:** invited 2026-12-24, not yet accepted. **Google Cloud:** Viewer since 2026-12-24. Other platforms: not invited yet | "That's up to Stéphane" | Using the known contact address unless Kyle gives another |
+| Kyle Lutze | Agreed 2026-12-23. **Invited 2026-12-24, not yet accepted:** Google Play, Epic (expires 2026-12-31), Amazon, Snap Store. **Active:** Google Cloud Viewer. **Open:** Apple, Microsoft, itch.io, Game Jolt, Newgrounds, GamePix, CrazyGames | "That's up to Stéphane" | Using the known contact address unless Kyle gives another |
 
 Do not write the invite addresses into this public repository. Record only which accounts each person has been invited to and has accepted.
