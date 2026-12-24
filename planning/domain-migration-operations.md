@@ -403,3 +403,13 @@ transfer, paid operation, DNS, hosting, nameserver, privacy, transfer-lock or ot
 resource change was performed. The registration entry remains until it becomes
 eligible for deletion. No future expiration or deletion is claimed as completed,
 and no follow-up automation was created.
+
+## Former-domain state check — 2026-12-24
+
+Read only, at the owner's request ("verify if glob2online.com was successfully transferred … into the new one").
+
+- **Registration: moved to GoDaddy, not to another Google Cloud project.** Mail shows the transfer was requested on 2026-12-02, auto-approved by Squarespace (Cloud Domains' registrar) on 2026-12-08 and confirmed complete by GoDaddy the same day. WHOIS agrees: registrar GoDaddy.com, LLC, updated 2026-12-08, expiry **2028-10-02** (the transfer added a year), transfer lock on. This supersedes the 2026-11-18 entry (renewal disabled in Cloud Domains).
+- **Old project `pharaoh-418820`:** `DELETE_REQUESTED`; its contents can no longer be read.
+- **DNS: in the new personal hosting project.** Cloud DNS zone `glob2online-com` (created 2026-10-27) is authoritative: its name servers match the registry delegation (`ns-cloud-d1`–`d4`). Records: apex A to Firebase Hosting, `www` CNAME to the hosting site, `app` A record, hosting verification TXT records.
+- **Serving:** `https://glob2online.com/` and `https://www.glob2online.com/` return 301 to `https://glob2.online/`; `https://app.glob2online.com/` returns 200.
+- No Cloud Domains registration exists in any project the owner's account can list (the Cloud Domains API is not enabled in them).
