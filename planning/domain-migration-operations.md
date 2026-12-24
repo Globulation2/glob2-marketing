@@ -441,6 +441,5 @@ Read only, at the owner's request ("verify if glob2online.com was successfully t
 
 - **Website publishing to the new Hosting site is refused.** Run 51504636478 failed at "create version" with 403. The deploy account holds the same two custom roles as in the old project, can read the site, create channels and create releases, but not versions; the owner account can. Unresolved. Until fixed, the public site keeps serving the last release from the old site `glob2-website-personal-20261027`, and new website changes cannot be published. The four website custom domains have therefore not moved.
 - Google Analytics refused to add `glob2-analytics-reader@globulation2…` ("doesn't match a Google Account"), three attempts over 40 minutes. The old reader still has access.
-- Server deploy through the new project: run 51511001914 dispatched about 04:40 UTC after the owner allowed it; result not yet recorded.
 - Request-log export (see [website analytics](website-analytics.md#request-logging-turned-on--2026-12-24)) is configured on the old site only; it needs turning on for the new site once the domains move.
 - Old project leftovers kept as fallback until the above is finished: stopped VM and its disk, a snapshot, the old static IP, registries, accounts, DNS zones and the old Hosting site.
