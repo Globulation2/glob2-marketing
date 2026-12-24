@@ -69,3 +69,7 @@ Game administration reporting is a separate source-defined system for authentica
 MKT-063 is complete for the authorized setup: account/report configuration is saved, reviewed source is published, opt-in behavior and live collection are checked, and an independent controlled visit is visible in processed Realtime output.
 
 Subsequent measurement should record ordinary report availability, genuine traffic periods and any collection/access limitations, keeping operator checks separate. Compare complete periods only after data exists; preserve any earlier server/platform evidence separately if subsequently found. Processed `play_click`/`download_click` report entries were not observed in this bounded verification and remain a reporting follow-up, not a claimed result.
+
+## Acquisition read — 2026-12-24
+
+Read only, in the owner's signed-in Chrome session (GA4 property "Glob2 — glob2.online", Traffic acquisition, 2026-09-24 to 2026-12-22; collection began about 2026-11-21 and counts only visitors who allow analytics). **74 sessions** in total: globulation2.org referral 32, direct 21, github.com 9, the owner's personal site 4, chatgpt.com 3, reddit.com 2, Google organic search 1, not set 1, internal QA 1. **No session came from itch.io, Game Jolt, GamePix, Newgrounds, Epic or any other store or portal.** Limits: opt-in collection undercounts; GamePix and the ad portals strip external links by policy; app stores usually pass no referrer. So this shows no measurable inbound from portals, not proof of none.
