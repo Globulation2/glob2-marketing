@@ -73,3 +73,14 @@ Subsequent measurement should record ordinary report availability, genuine traff
 ## Acquisition read — 2026-12-24
 
 Read only, in the owner's signed-in Chrome session (GA4 property "Glob2 — glob2.online", Traffic acquisition, 2026-09-24 to 2026-12-22; collection began about 2026-11-21 and counts only visitors who allow analytics). **74 sessions** in total: globulation2.org referral 32, direct 21, github.com 9, the owner's personal site 4, chatgpt.com 3, reddit.com 2, Google organic search 1, not set 1, internal QA 1. **No session came from itch.io, Game Jolt, GamePix, Newgrounds, Epic or any other store or portal.** Limits: opt-in collection undercounts; GamePix and the ad portals strip external links by policy; app stores usually pass no referrer. So this shows no measurable inbound from portals, not proof of none.
+
+## Traffic outside the consent prompt — 2026-12-24
+
+Question from the owner: how much traffic does not accept analytics, and what is known about it. Read only.
+
+- **No request-level record exists.** The site is on Firebase Hosting, and its Cloud Logging link is off: the hosting project holds no `firebase_domain` request logs. The site sends nothing to GA4 before consent, and it does not count declines. So visits, pages, referrers and countries of non-consenting visitors are unknown.
+- **Bytes served (Cloud Monitoring, `firebasehosting.googleapis.com/network/sent_bytes_count`, domain glob2.online):** 53.3 GB from 2026-11-02 to 2026-12-24. Typical day 100–400 MB. A burst from 2026-12-05 to 2026-12-15 served about 43 GB (15.5 GB on 12-11, 8.3 GB on 12-13, 5.8 GB on 12-10); cause unknown without logs. The built site is 143 MB, so the peak day equals about 108 full copies. Bytes include crawlers, the site monitor (every 15 minutes) and deploy smoke tests, so they cannot be turned into a visitor count.
+- **GitHub release downloads (all sources, not only the website):** v0.11.9.3 (2026-11-29) 376; v0.11.9.6 (2026-12-10) 634, of which Windows setup 216 and Windows ZIP 254; v0.11.9.7 (2026-12-23) 48 on its first day. These include release pipelines, package bots and mirrors.
+- **Compare:** GA4 recorded 74 consenting sessions in about a month.
+
+Next step if wanted (owner decision, not done): link Firebase Hosting to Cloud Logging, which records every request (path, referrer, user agent, country) without cookies; the privacy policy would need a matching line.
