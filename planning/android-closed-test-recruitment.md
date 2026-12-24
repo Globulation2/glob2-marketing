@@ -12,6 +12,22 @@ The form requires a Google Play email address with email-format validation, a pr
 
 This is an interest-intake form. A submission does not add someone to Play's eligible tester list, opt them into the closed test, establish installation or count toward the production gate. Admit willing testing volunteers through the current verified Play configuration before sending joining instructions. No response submission, response count, new outreach, tester admission or Play opt-in is established by creating the form. Existing posts have not been updated with this link.
 
+## Self-serve joining through a Google Group — 2026-12-24
+
+The signup form drew **0 responses** in the five weeks after 2026-11-19, so on 2026-12-24 the user chose to replace manual email admission with a Google Group anyone can join, and asked for a plain step-by-step walkthrough on the website ("No one really uses Google Groups, so its unlikely to be intuitive").
+
+**Console state read 2026-12-24, before the change:** **3 testers opted in** (requirement unchanged: 12, continuously for 14 days), Main Testers email list **9 users**, Closed testing - Alpha on **0.11.9.6 (92814722)**, 178 countries. Last 28 days: 5 device acquisitions, 6 first opens, 7 monthly active devices. The console does not show which three accounts are opted in.
+
+**Group:** [Globulation 2 Android Testers](https://groups.google.com/g/glob2-android-testers) (`glob2-android-testers@googlegroups.com`), created by the user's developer account. Settings: anyone on the web can see the group page and join without approval; only owners can post or view the member list; conversations visible to members only. The signed-out group page returned HTTP 200 with the group name. The non-member "Join group" flow has not been exercised with a second account.
+
+**Existing testers carried over:** a Play track uses email lists *or* Google Groups, not both, so the nine Main Testers addresses were added to the group as direct members first (no welcome message; Google sends its own "added to group" notice). The member list showed all nine and the pending list showed none before the track was changed. Addresses stay outside this repository.
+
+**Play change:** Closed testing - Alpha testers set to "Google Groups: glob2-android-testers@googlegroups.com", saved and **sent for review 2026-12-24** (Publishing overview: "Changes in review", quick checks running; Google quotes up to 7 days). Not yet approved. Until it is, eligibility still follows the email list, and a new group member cannot opt in. The Main Testers list itself was left in place.
+
+**Website walkthrough:** [glob2-online-website#106](https://github.com/Globulation2/glob2-online-website/pull/106) adds `/android-testing/` (join the group → "Become a tester" → install from Play, with troubleshooting) and points the home banner and the downloads Android row at it instead of the form. **Open, not merged:** held until the Play review is approved.
+
+**Next:** check the Play review daily; when approved, verify the saved tester setting, merge the website PR, and confirm a fresh account can complete all three steps. Existing Discord and Facebook posts still ask for a DM and have not been updated. The signup form remains published but is no longer linked once the PR merges.
+
 ## Requirement and starting evidence
 
 Fresh authenticated console inspection for this effort, **2026-10-31**, confirmed **0 currently opted-in testers**, **12 required continuously for the preceding 14 days**, **Apply for production disabled**, and **Production inactive**. Package `org.globulation2.glob2` has **Closed Alpha Active**, version **0.11.2.0 / code 87687438**, available in **178 countries**. The closed-testing release task is completed. The Testers tab uses **Email lists**; the selected **Main Testers** list has **4 eligible users**. **Google Groups is unselected.** Four allowlisted users do not equal four opted-in testers. This read-only inspection changed no settings. The [earlier console record](approved-storefront-rollout.md#google-console-publication-and-windows-availability-recheck--2026-10-31) is consistent; these counts are dated observations, not a live counter.
@@ -161,7 +177,8 @@ Avoid committing email addresses, handles, group membership, private messages or
 | Publish Facebook profile post | Published; fresh reload verified | [Published post](https://www.facebook.com/brad.arsenault.211964/posts/pfbid02QXZxxTuG9DtNRD1N3HsJBv4huwQ8f18LrQqKFH9CrFtYvdSjMZs3cADaX34NYksTl), existing Public audience retained; no boost/story/groups or measured reach. |
 | Send Facebook personal invitations | 2 Messenger invitations sent and verified | Sent-message receipts and empty composers in matched existing conversations, 1:51 PM and 1:52 PM displayed local time; included in fourteen direct invitations. Recipient identities remain private. |
 | Correct onboarding for iPhone interest | Earlier Android follow-up Delivered; correction not sent | Reinspection found already-stated iPhone use, so Android instructions were inappropriate. Correction authorized but unsent: unstable composer input prevented exact-text verification. No Android eligibility admission, opt-in or installation verified. |
-| Reach 20 real opted-ins | Not started | Planning target only; dated aggregate console checks needed. |
+| Self-serve joining via Google Group | Group created and nine listed testers added 2026-12-24; Play tester-source change **in review**; website walkthrough PR open, held | See [self-serve joining](#self-serve-joining-through-a-google-group--2026-12-24). Next: approval check, then merge [website#106](https://github.com/Globulation2/glob2-online-website/pull/106). |
+| Reach 20 real opted-ins | In progress: 3 opted in on 2026-12-24 | Planning target only; dated aggregate console checks needed. |
 | Maintain qualifying cohort and collect feedback | Not started | At least 12 continuously opted in for 14 days; actual useful participation evidence. |
 | Apply for production access | Blocked by current recorded gate | Confirm eligibility and answer recruitment/testing/readiness questions honestly. |
 | Publish Android production release | Not completed | Production access plus current artifact/platform preflight; track separately in publishing ledger. |
