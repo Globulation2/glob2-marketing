@@ -16,14 +16,14 @@ Evidence levels used below: **prepared** (drafted locally), **saved** (stored on
 
 | Portal | State | Next step |
 |---|---|---|
-| Game Jolt | **Live** with release 0.11.903 (0.11.9.3) since 2026-11-29; textured terrain verified on gamejolt.net | Launch devlog post (awaiting approval) |
-| Newgrounds | Published 2026-11-28, then un-published by Newgrounds for an unnamed terms violation; support emailed 2026-11-28, no reply yet. Project 8315233 holds the 0.11.9.3 zip ("Ready to be Published", preview verified 2026-11-29) | Do not republish until Newgrounds replies |
-| CrazyGames | 0.11.9.1 (lite) **rejected** 2026-11-29 11:26 UTC for overall quality. No resubmission for now; asked CrazyGames which part fell short (email 2026-11-29) | Read their reply, then decide whether a new submission with the full build is worth it |
-| GameDistribution | Game 82030 with 0.11.9.3 uploaded, SDK verified, activation requested 2026-12-02: In Review | GameDistribution QA decision |
+| Game Jolt | **Live** with release 0.11.903 (0.11.9.3) since 2026-11-29; public page re-read 2026-12-23 (Version 0.11.903, 0 followers) | Launch devlog post (awaiting approval). No 0.11.9.4–0.11.9.7 upload: the portal build hides online play, so the server cutover does not affect it |
+| Newgrounds | Published 2026-11-28, then un-published by Newgrounds for an unnamed terms violation; support emailed 2026-11-28. **No reply by 2026-12-23** (mail and Newgrounds PM inbox both empty); the project page still reads "un-published", and the public URL returns "That submission doesn't exist" | Owner decision: follow up with support, or drop |
+| CrazyGames | 0.11.9.1 (lite) **rejected** 2026-11-29 for overall quality. Clarification email of 2026-11-29 **unanswered by 2026-12-23**. CrazyGames paused submissions from unpublished developers 2026-12-21 to 2027-01-10, and from 2027-01-10 allows one game in review at a time | Dropped by the owner (2026-11-29); nothing pending |
+| GameDistribution | **Denied** 2026-12-16 09:21 UTC: "does not fit with our catalog". They invite a resubmission with proof of performance elsewhere (statistics, or App Store / Play links in the bundle field). Mail found 2026-12-23 | Owner decision: resubmit with store links, or drop |
 | Yandex Games | Parked | Not accepting new developer applications; the full build is also over its 100 MB limit |
-| Poki | Submit form filled 2026-11-28 with the hosted lite link (serves 0.11.9.3 since 2026-11-29 14:31 UTC); Submit is the owner's | Lite edition is ready (8 MB startup); needs a lite portal package, then apply |
-| GamePix | 0.11.9.1 review cancelled 2026-11-29 at the owner's request; 0.11.9.3 uploaded, preview verified and submitted for review the same day | Publish when approved |
-| Armor Games | Pitch email **prepared** as a draft, not sent | The user checks the generative-AI disclosure line and sends it |
+| Poki | **Declined** 2026-12-02: Poki is "currently unable to give you early access" to its Playtesting process and is limiting beta testers. Mail found 2026-12-23 | None; reapply if Poki opens up |
+| GamePix | **Live.** 0.11.9.3 approved 2026-11-30 15:39 UTC; public at https://www.gamepix.com/play/globulation-2 (read 2026-12-23: release and last update 2026-11-30, rating 6 from 4 votes). The 7–14 day limited-channel period has passed | Dashboard read (stats) needs the owner signed in to my.gamepix.com |
+| Armor Games | Pitch **not sent**. On 2026-12-23 the Gmail draft no longer exists and no mail to Armor Games was sent | Owner decision: redraft and send, or drop |
 
 ## Build and packaging (glob2 repository)
 
@@ -405,4 +405,12 @@ Listing research for every portal (2026-11-26, commit 1f95e7b): see the `analysi
 **CrazyGames dropped, 2026-11-29.** After the rejection the owner pointed out that the standard build's initial download is far below its full size. Measured locally: the lite upload fetches 25.7 MB uncompressed, 10.9 MB gzip, before the first lesson (the QA Tool reported 10.3 MB, so CrazyGames counts compressed transfer). The standard 0.11.9.3 upload fetches 52.0 MB uncompressed, 25.8 MB gzip, before the menu (about 40 MB with translations, CJK font and music sets; the HD art streams in afterwards). So the full build fits the 50 MB initial download, and the lite choice rested on uncompressed figures. A standard CrazyGames package was built (`glob2-0.11.9.3-crazygames.zip`, 207.6 MB unpacked, 540 files), and glob2 PR 2024 switches the release's CrazyGames leg to the standard edition. The rejected game takes no new version: CrazyGames' FAQ allows only a new submission with "clear improvements". The owner decided not to submit to CrazyGames again.
 
 **Clarification asked, 2026-11-29.** The owner then asked to find out whether the rejection was about gameplay, visual quality or a bug in the build. CrazyGames' support page routes "My game listing" questions to submissions@crazygames.com. On the owner's "go for it" after reviewing the draft, Claude sent the email from the account address (Gmail thread 1a228983367f8890). It asks which part fell short (gameplay, visual quality, onboarding, or a bug), and notes that the lite edition was submitted and that the full edition fits the 50 MB initial download. PR 2024 (standard edition for CrazyGames) was merged at the owner's request so the release builds it if we go back.
+
+**Status sweep, 2026-12-23 (read only, about 23:50 UTC).** The owner asked where the portals stand and to check anything pending. Three decisions had arrived by mail and were not in this ledger:
+
+- **GamePix approved** 2026-11-30. The public page loads with the approved copy.
+- **Poki declined** early access 2026-12-02.
+- **GameDistribution denied** the game 2026-12-16 (catalog fit, no defect named).
+
+Also read: Game Jolt public page (0.11.903); Newgrounds project page and PM inbox in the signed-in Chrome session (still un-published, no messages); CrazyGames mail (no answer; submissions pause). The gjpush token request draft is also gone from Gmail and was never sent, so Game Jolt uploads stay manual. Not read: the GamePix and GameDistribution dashboards (both signed out). Nothing was changed or sent on any portal.
 

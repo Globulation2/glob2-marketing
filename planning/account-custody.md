@@ -37,6 +37,6 @@ Correction to the entry above: Gmail shows the 2026-12-10 email was sent from th
 | --- | --- | --- | --- |
 | Stéphane Magnenat | Awaiting reply | Awaiting reply | — |
 | Leo Wandersleb | Awaiting reply | Awaiting reply | — |
-| Kyle Lutze | Awaiting reply | Awaiting reply | — |
+| Kyle Lutze | **Agreed** 2026-12-23 ("sure"); no invites sent yet | "That's up to Stéphane" | Not given yet |
 
 Do not write the invite addresses into this public repository. Record only which accounts each person has been invited to and has accepted.

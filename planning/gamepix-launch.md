@@ -4,14 +4,15 @@
 
 [GamePix](https://www.gamepix.com/) is a web games platform owned by Xsolla. It hosts HTML5 games in an iframe on its own site.
 
-## Status — 2026-11-26
+## Status — 2026-12-23
 
 | State | GamePix |
 | --- | --- |
-| Prepared | Release pipeline builds a verified GamePix upload; listing copy approved |
-| Saved on GamePix | Draft game entry [BL8O73](https://my.gamepix.com/games/globulation-2) with the approved title, tags, description, How to Play, icon and cover, and the Info settings. No build attached |
-| Submitted for review | No |
-| Publicly live | No |
+| Submitted for review | 0.11.9.3, 2026-11-29 |
+| Approved | 2026-11-30 15:39 UTC (mail: mobile usability and SDK integration approved; limited channels for 7–14 days, then full distribution) |
+| Publicly live | Yes: https://www.gamepix.com/play/globulation-2, read 2026-12-23 (release date 2026-11-30, rating 6 from 4 votes) |
+
+The earlier steps follow.
 
 Done:
 - Outreach answered.
@@ -234,6 +235,7 @@ Status: **approved by the owner** ("Approve and add") and **saved on GamePix**. 
 
 - **2026-11-28:** the owner uploaded the 0.11.9.1 GamePix zip; release submitted for review (see [web-portal-rollout](web-portal-rollout.md)).
 - **2026-11-29, about 18:15–18:35 UTC: replaced with 0.11.9.3.** The owner asked to pull the in-review build and update it. Submitted builds turn out not to be locked: the Submit for Review tab has a "Cancel review" button, which returns the release to draft ("Your game will go back to draft so you can fix it") and reopens the Build tab's upload. On the owner's "Yes, cancel and resubmit", Claude cancelled the review. The owner uploaded `glob2-0.11.9.3-gamepix.zip` (117 MB, browser-release run 46268057543), and it processed to a new version code. In the GamePix preview player the game loads with textured terrain and starts the first-visit lesson, and the SDK log shows Loading (to 100), Loaded and Game start. Claude replaced the release notes with 0.11.9.3 notes (memory use, terrain glitch fixes; links and online sign-in still hidden), left the description and controls unchanged, and submitted: "Game in review!". The cancellation gave up about a day of queue position.
+- **2026-11-30 15:39 UTC: approved.** GamePix mailed "Globulation 2 game has been approved". The mail was first read on 2026-12-23; the public page was live on that date. The dashboard was not read (signed out).
 
 ## Open decisions and next steps
 
@@ -244,4 +246,4 @@ Status: **approved by the owner** ("Approve and add") and **saved on GamePix**. 
 5. **How to Play copy.** Saved. The description also carries the controls; it could drop them to free characters for gameplay. Owner decision.
 6. **Icon and cover.** Uploaded and verified on 2026-11-26.
 7. **Build.** After the next release with #1932, either upload that release's zip or switch to a Game URL (see the proposal above). Re-test in the Testing Toolkit first.
-8. **Submission.** 0.11.9.3 in review since 2026-11-29. A submitted build is not locked: "Cancel review" returns it to draft. Submit only a build that has passed the Testing Toolkit and includes #1932.
+8. **Submission.** 0.11.9.3 approved 2026-11-30 and live. A submitted build is not locked: "Cancel review" returns it to draft. Submit only a build that has passed the Testing Toolkit and includes #1932.
