@@ -448,6 +448,8 @@ Read only, at the owner's request ("verify if glob2online.com was successfully t
 
 - Analytics reader fixed (owner: "We can add a new account or create a new account if we need to", no restore of the old one): the Analytics console refuses every service account from the new project, a brand-new one included, so the new account `glob2-ga-reader@globulation2.iam.gserviceaccount.com` was added as Viewer on property 565351683 through the Analytics Admin API (`properties.accessBindings.create` in Google's API Explorer; the owner clicked Execute and approved the Google prompt; response 200). A report run as that account returns data. The owner's account holds token-creator on it, which is how scripted reads sign in. The unused `glob2-analytics-reader@globulation2…` was deleted. The dead old-project reader row is still listed in Analytics: removing it fails with "Failed to update data", and it grants nothing since the account no longer exists.
 
+- Final cleanup (owner: "Sign-in works, delete"): the owner confirmed a real Google sign-in through the new client, then the old sign-in client (`888234813688-o6gb…`) was deleted in the old project's console (restorable for 30 days). The two old-project accounts were already gone from Play Console's user list once their service accounts were deleted; it now lists the owner, the two `globulation2` accounts and a pending invite. The server's config backups from the client switch still hold the old, now useless, client secret.
+
 **Open:**
 
-- Still to remove by hand in consoles: the old Google sign-in client in the old project, and the two dead old-project accounts in Play Console users.
+- Nothing outstanding for the move. Later, unrelated: the `e2-medium` decision after a week of memory data, and about 6 GB of October leftovers under `/opt/glob2`.
