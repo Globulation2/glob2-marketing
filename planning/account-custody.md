@@ -31,12 +31,16 @@ No replies had arrived by 2026-12-23 (Gmail, excluding spam, and the public glob
 
 Correction to the entry above: Gmail shows the 2026-12-10 email was sent from the bradley.allen.arsenault address, and it appears in the public list archive, so it was not held for moderation.
 
+## Invite addresses requested from Kyle — 2026-12-23
+
+On the owner's instruction, a private reply asked Kyle which address to use for each platform's invite and to have two-factor authentication on. It said Google Play, Microsoft, Epic and Apple would come first and the rest later. No invites have been sent. Gmail message ID `1a2a5ae5e6f9d678`.
+
 ## Status
 
 | Person | Platform custody | GitHub owner role for Bradley | Invite email |
 | --- | --- | --- | --- |
 | Stéphane Magnenat | Awaiting reply | Awaiting reply | — |
 | Leo Wandersleb | Awaiting reply | Awaiting reply | — |
-| Kyle Lutze | **Agreed** 2026-12-23 ("sure"); no invites sent yet | "That's up to Stéphane" | Not given yet |
+| Kyle Lutze | **Agreed** 2026-12-23 ("sure"); no invites sent yet | "That's up to Stéphane" | Asked 2026-12-23 |
 
 Do not write the invite addresses into this public repository. Record only which accounts each person has been invited to and has accepted.
