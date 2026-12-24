@@ -435,6 +435,7 @@ Read only, at the owner's request ("verify if glob2online.com was successfully t
 - NameCheap: `glob2.online` name servers changed to `ns-cloud-b1`–`b4` after the owner signed in (about 04:55 UTC; WHOIS shows the new set).
 - New Google sign-in client created in `globulation2` after the owner agreed to Google's API Services User Data Policy ("I agree"): web client "Globulation 2 Online" with the old client's four origins and two redirect URIs, branding links to the home, privacy and terms pages, published to production. Its public client ID is stored as secret `GLOB2_GOOGLE_OAUTH_CLIENT_ID`.
 - Server switched to the new sign-in client at 05:03 UTC: the owner stored the secret in Secret Manager, and `deploy/configure-signin.py` wrote it and the client ID to the server and restarted the API and worker (config backups kept beside the files). `/auth/google/start` now redirects with the new client ID and Google shows its sign-in page rather than an error; a full sign-in by a person is not yet confirmed.
+- First server deploy through the new project succeeded (mirror run 51511001914, about 04:40–05:30 UTC): all image builds pushed to the new registry and the deploy step passed; the site monitor passes afterwards and the sign-in redirect still carries the new client ID.
 
 **Open:**
 
