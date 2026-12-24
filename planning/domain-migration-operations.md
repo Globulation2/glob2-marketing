@@ -450,6 +450,8 @@ Read only, at the owner's request ("verify if glob2online.com was successfully t
 
 - Final cleanup (owner: "Sign-in works, delete"): the owner confirmed a real Google sign-in through the new client, then the old sign-in client (`888234813688-o6gb…`) was deleted in the old project's console (restorable for 30 days). The two old-project accounts were already gone from Play Console's user list once their service accounts were deleted; it now lists the owner, the two `globulation2` accounts and a pending invite. The server's config backups from the client switch still hold the old, now useless, client secret.
 
+- Server leftovers removed (owner: "clean up the 6 GB of October leftovers"): about 9 GB under `/opt/glob2` deleted, all dated October and referenced by no container, compose file or service: `test`, `test-closed`, `web-load`, four `web-client-backup-*` folders, two `admin-web-*` build folders, `ai-map-image`, `stripe-sandbox-fix`, `artifacts`, and nine old build and deploy logs. Kept: `src` (live checkout, including its build folder the deploy uses), `config`, `backups`, `deploys`, `key-archive`, `web-client`. `/opt/glob2` is now 12 GB; all containers up and the site monitor passes.
+
 **Open:**
 
-- Nothing outstanding for the move. Later, unrelated: the `e2-medium` decision after a week of memory data, and about 6 GB of October leftovers under `/opt/glob2`.
+- Nothing outstanding for the move. Later, unrelated: the `e2-medium` decision after a week of memory data.
