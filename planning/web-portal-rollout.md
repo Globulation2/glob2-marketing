@@ -22,7 +22,7 @@ Evidence levels used below: **prepared** (drafted locally), **saved** (stored on
 | GameDistribution | **Denied** 2026-12-16 09:21 UTC: "does not fit with our catalog". They invite a resubmission with proof of performance elsewhere (statistics, or App Store / Play links in the bundle field). Mail found 2026-12-23 | Owner decision: resubmit with store links, or drop |
 | Yandex Games | Parked | Not accepting new developer applications; the full build is also over its 100 MB limit |
 | Poki | **Declined** 2026-12-02: Poki is "currently unable to give you early access" to its Playtesting process and is limiting beta testers. Mail found 2026-12-23 | None; reapply if Poki opens up |
-| GamePix | **Live.** 0.11.9.3 approved 2026-11-30 15:39 UTC; public at https://www.gamepix.com/play/globulation-2 (read 2026-12-23: release and last update 2026-11-30, rating 6 from 4 votes). The 7–14 day limited-channel period has passed | Dashboard read (stats) needs the owner signed in to my.gamepix.com |
+| GamePix | **Live.** 0.11.9.3 approved 2026-11-30 15:39 UTC; public at https://www.gamepix.com/play/globulation-2 (read 2026-12-23: release and last update 2026-11-30, rating 6 from 4 votes). The 7–14 day limited-channel period has passed | Dashboard read 2026-12-24: Status LIVE, distribution to GamePix.com and partner websites, **1 game played in 30 days**, 0.00 €. Owner: update payment settings (dashboard notice). Traffic is the open problem |
 | Armor Games | Pitch **not sent**. On 2026-12-23 the Gmail draft no longer exists and no mail to Armor Games was sent | Owner decision: redraft and send, or drop |
 
 ## Build and packaging (glob2 repository)
