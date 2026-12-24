@@ -28,11 +28,19 @@ Start the Tumbleweed, Arch, and Debian candidates in parallel. Use the Debian so
 | Debian 13 | `0.9.4.4-8`. [Source index](https://packages.debian.org/stable/source/allpackages) | Check build and upgrade compatibility. Assess backport eligibility after the unstable upload. | Local SDL3_net passed. Downstream dependency decision pending |
 | Ubuntu development series | `0.9.4.4` series. [Launchpad publishing history](https://launchpad.net/ubuntu/+source/glob2/+publishinghistory) | Sync from Debian when eligible or prepare a merge when an Ubuntu delta is required. | Depends on Debian upload |
 | Ubuntu 26.10 and 26.04 LTS | `0.9.4.4-11`. [Launchpad publishing history](https://launchpad.net/ubuntu/+source/glob2/+publishinghistory) | Rebuild the Debian candidate on both releases and assess released-series backports separately. | Native arm64 build queued on 26.10. Local dependency passed on 26.04 |
-| Fedora Rawhide | `0.9.4.4` series. [Package overview](https://packages.fedoraproject.org/pkgs/glob2/glob2/) | Use the maintained dist-git spec, qualify in mock, and work with maintainers on Koji and Bodhi. | SDL3_net confirmed. Candidate build pending |
-| Fedora 45 | `0.9.4.4-75.fc45`. [Package overview](https://packages.fedoraproject.org/pkgs/glob2/glob2/) | Check the Rawhide candidate on Fedora 45 and confirm released-branch update eligibility. | Full package build running. Recording smoke and upstream RPM compatibility passed |
+| Fedora Rawhide | `0.9.4.4` series. [Package overview](https://packages.fedoraproject.org/pkgs/glob2/glob2/) | Land the open [dist-git pull request 2](https://src.fedoraproject.org/rpms/glob2/pull-request/2), then have a maintainer upload the source archive to lookaside and build in Koji. | **In review.** Pull request opened with 0.11.7.0; review fixes pushed and answered 2026-12-24. Move to 0.11.9.8 before merge: 0.11.7.0 cannot play online |
+| Fedora 45 | `0.9.4.4-75.fc45`. [Package overview](https://packages.fedoraproject.org/pkgs/glob2/glob2/) | After Rawhide lands, confirm released-branch update eligibility with the maintainer and go through Bodhi. | 0.11.7.0 scratch builds produced RPMs on all five architectures. No branch update proposed |
 | Gentoo | Former `games-strategy/glob2` removed. [Removal record](https://github.com/gentoo/gentoo/commit/3e8ec1262d16c7ce12b1dfb785e0339602a6f5f8) | Test a CMake ebuild with pkgcheck and a clean emerge, then seek Games or proxy-maintainer review. | Draft SDL3_net ebuild installed on arm64. Game ebuild installation and review pending |
 
 The first milestone is a reviewable OBS request and Arch packaging change, with the Debian sid source package ready for Games Team review.
+
+## Log
+
+- **2026-12-24 — Fedora review comments addressed.** Reviewer `cheese` (josef radinger) had asked for shell completion macros (2026-11-29), more CMake macros and desktop file validation (2026-12-02) on [pull request 2](https://src.fedoraproject.org/rpms/glob2/pull-request/2). **Approval:** the owner answered "Yes, then 0.11.9.8" to pushing the fixes and posting the reply, then moving the pull request to 0.11.9.8.
+  - **Pushed:** commit `8caf601` to `genixpro`'s fork, branch `glob2-0.11.7.0-cmake`. It uses the `%cmake`, `%cmake_build`, `%cmake_install` and completion directory macros, and validates the desktop file and AppStream metadata in `%check`. [Reply posted](https://src.fedoraproject.org/rpms/glob2/pull-request/2#comment-358545).
+  - **Verified** on Rawhide aarch64 in a container (plain `rpmbuild`, not mock): full build, upgrade from 0.9.4.4-75, clean `rpm -V`, 128-tick checksum `1cea58cc`, profile kept after removal. The spec has no rpmlint warnings. Other architectures were not rebuilt with this change.
+  - **Next:** 0.11.9.8 is drafted locally and being test-built. It needs the owner's approval of the diff before it is pushed. 0.11.7.0 cannot play online since the ML-DSA-87 change in 0.11.9.5.
+  - **Waiting on:** the reviewer's answer, and a maintainer to upload the source archive to Fedora lookaside.
 
 ## Second wave
 
