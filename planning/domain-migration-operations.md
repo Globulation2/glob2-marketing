@@ -413,3 +413,32 @@ Read only, at the owner's request ("verify if glob2online.com was successfully t
 - **DNS: in the new personal hosting project.** Cloud DNS zone `glob2online-com` (created 2026-10-27) is authoritative: its name servers match the registry delegation (`ns-cloud-d1`–`d4`). Records: apex A to Firebase Hosting, `www` CNAME to the hosting site, `app` A record, hosting verification TXT records.
 - **Serving:** `https://glob2online.com/` and `https://www.glob2online.com/` return 301 to `https://glob2.online/`; `https://app.glob2online.com/` returns 200.
 - No Cloud Domains registration exists in any project the owner's account can list (the Cloud Domains API is not enabled in them).
+
+## Hosting moved to a dedicated Google Cloud project — 2026-12-24
+
+**Approval:** after a hosting cost review, the owner said "it makes sense to move it to its own project properly" and chose: no organization, project ID `globulation2`, buckets keep their names, a new Google sign-in client. For the console-only steps: "you can do the steps you need me for by opening them up in chrome".
+
+**Cost work first (same session, old project `bradley-personal-20261027`):** registry cleanup policies set, about 90 GB of unused images and build leftovers removed from the VM, VM resized from `e2-standard-4` to `e2-standard-2`, boot disk replaced 150 GB to 80 GB, two old machine images and the old disk deleted. Source PR Globulation2/glob2#2061 makes each deploy remove unused images.
+
+**Done in `globulation2` (project number 1001764738396):**
+
+- Budget of 150 CAD a month with alerts. Network `glob2`, firewall rules for web and IAP SSH only, static IP `34.130.165.38`.
+- VM `glob2-staging` recreated from a snapshot; all 13 containers healthy. `app.glob2.online` and `app.glob2online.com` point at the new IP. Outages during the night's cutovers: 01:56–02:00, about 02:16–02:19 and 03:33–03:38 UTC.
+- Buckets `glob2-backups`, `glob2-browser` and `glob2-website-public` moved under the same names; object counts and sizes matched. Public website objects returned 403 for about a minute during the move.
+- Artifact registries, service accounts, custom roles, keyless GitHub sign-in (Workload Identity Federation) pools and providers, uptime checks and alert policies recreated. The default compute account holds no role.
+- Cloud DNS zones `glob2-online` and `glob2online-com` copied record for record (name servers `ns-cloud-b1`–`b4.googledomains.com`).
+- GitHub settings switched: release mirror deploy, browser-release and Play environments; website repository deploy, feed and Twitch settings.
+- Play Console: `glob2-play-internal@globulation2…` and `glob2-play-production@globulation2…` invited with the app-level permissions in the release guide; both show Active. The old project's two accounts are still listed.
+- Source PR Globulation2/glob2#2064 and website PR Globulation2/glob2-online-website#104 merged; release mirror synced to public master `032df5d537`.
+- GoDaddy: `glob2online.com` name servers changed to `ns-cloud-b1`–`b4` (submitted about 04:25 UTC; the registry still showed the old set minutes later).
+- Ratings and Twitch feed jobs ran successfully against the moved bucket with the new accounts (runs 51508780350, 51508784280).
+
+**Open:**
+
+- **Website publishing to the new Hosting site is refused.** Run 51504636478 failed at "create version" with 403. The deploy account holds the same two custom roles as in the old project, can read the site, create channels and create releases, but not versions; the owner account can. Unresolved. Until fixed, the public site keeps serving the last release from the old site `glob2-website-personal-20261027`, and new website changes cannot be published. The four website custom domains have therefore not moved.
+- `glob2.online` name servers at NameCheap: needs the owner's sign-in.
+- New Google sign-in client: consent screen form filled in the new project, waiting on the owner's agreement to Google's API user-data policy.
+- Google Analytics refused to add `glob2-analytics-reader@globulation2…` ("doesn't match a Google Account"), three attempts over 40 minutes. The old reader still has access.
+- A server deploy through the new project has not been run yet.
+- Request-log export (see [website analytics](website-analytics.md#request-logging-turned-on--2026-12-24)) is configured on the old site only; it needs turning on for the new site once the domains move.
+- Old project leftovers kept as fallback until the above is finished: stopped VM and its disk, a snapshot, the old static IP, registries, accounts, DNS zones and the old Hosting site.
