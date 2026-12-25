@@ -64,12 +64,16 @@ On the owner's instruction, a private email told Kyle which invites to expect (G
 
 After the owner signed in, Kyle was invited with the roles Developer and Marketing, limited to Globulation 2 (the only app). App Store Connect confirmed the invitation was sent. These roles can upload builds and edit the listing, but cannot submit app versions for review, manage users or see finance. App Manager can submit versions but also includes "Manage users and roles", so it was not used; the owner can raise the role later. The first email to Kyle did not mention this invite, so a short follow-up on the same thread did (Gmail message ID `1a2a8ff6c4d15e02`).
 
+## Check-in — 2026-12-25
+
+Read only. Google Play lists Kyle as Active, so that invite was accepted. Epic, Amazon and Snap Store still show Kyle's invites as pending; Epic's expires 2026-12-31. App Store Connect was signed out, so Apple was not checked. No reply in the custody email thread since the invites, and nothing from Stéphane or Leo. The owner's GitHub organization role is still `member`.
+
 ## Status
 
 | Person | Platform custody | GitHub owner role for Bradley | Invite email |
 | --- | --- | --- | --- |
 | Stéphane Magnenat | Awaiting reply | Awaiting reply | — |
 | Leo Wandersleb | Awaiting reply | Awaiting reply | — |
-| Kyle Lutze | Agreed 2026-12-23. **Invited 2026-12-24, not yet accepted:** Google Play, Epic (expires 2026-12-31), Amazon, Snap Store, Apple. **Active:** Google Cloud Viewer. **Open:** Microsoft, itch.io, Game Jolt, Newgrounds, GamePix, CrazyGames | "That's up to Stéphane" | Using the known contact address unless Kyle gives another |
+| Kyle Lutze | Agreed 2026-12-23. **Accepted:** Google Play (seen Active 2026-12-25). **Invited 2026-12-24, not yet accepted:** Epic (expires 2026-12-31), Amazon, Snap Store, Apple (not rechecked 2026-12-25). **Active:** Google Cloud Viewer. **Open:** Microsoft, itch.io, Game Jolt, Newgrounds, GamePix, CrazyGames | "That's up to Stéphane" | Using the known contact address unless Kyle gives another |
 
 Do not write the invite addresses into this public repository. Record only which accounts each person has been invited to and has accepted.
