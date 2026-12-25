@@ -68,11 +68,15 @@ After the owner signed in, Kyle was invited with the roles Developer and Marketi
 
 Read only. Google Play lists Kyle as Active, so that invite was accepted. Epic, Amazon and Snap Store still show Kyle's invites as pending; Epic's expires 2026-12-31. App Store Connect was signed out, so Apple was not checked. No reply in the custody email thread since the invites, and nothing from Stéphane or Leo. The owner's GitHub organization role is still `member`.
 
+## Stéphane agreed; GitHub ownership granted — 2026-12-25
+
+Stéphane replied on the public list: willing to be a backup admin, and has made the owner an owner of the Globulation2 GitHub organization. GitHub's API confirms role `admin`, state `active`. Stéphane also asked for a news item and links to the new web version and binaries on the globulation2.org wiki. Checked the same day: Download and Install already links v0.11.9.8, glob2.online and the browser game; the English Main Page has none of those links. The reply also raised a concern that the pace of AI-implemented work is hard for the community to follow; the owner has not answered yet. Epic, Amazon, Snap and Apple were not rechecked in this pass because the browser was disconnected.
+
 ## Status
 
 | Person | Platform custody | GitHub owner role for Bradley | Invite email |
 | --- | --- | --- | --- |
-| Stéphane Magnenat | Awaiting reply | Awaiting reply | — |
+| Stéphane Magnenat | Agreed 2026-12-25. No platform invites sent yet | Granted 2026-12-25 | — |
 | Leo Wandersleb | Awaiting reply | Awaiting reply | — |
 | Kyle Lutze | Agreed 2026-12-23. **Accepted:** Google Play (seen Active 2026-12-25). **Invited 2026-12-24, not yet accepted:** Epic (expires 2026-12-31), Amazon, Snap Store, Apple (not rechecked 2026-12-25). **Active:** Google Cloud Viewer. **Open:** Microsoft, itch.io, Game Jolt, Newgrounds, GamePix, CrazyGames | "That's up to Stéphane" | Using the known contact address unless Kyle gives another |
 
