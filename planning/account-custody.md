@@ -72,11 +72,15 @@ Read only. Google Play lists Kyle as Active, so that invite was accepted. Epic, 
 
 Stéphane replied on the public list: willing to be a backup admin, and has made the owner an owner of the Globulation2 GitHub organization. GitHub's API confirms role `admin`, state `active`. Stéphane also asked for a news item and links to the new web version and binaries on the globulation2.org wiki. Checked the same day: Download and Install already links v0.11.9.8, glob2.online and the browser game; the English Main Page has none of those links. The reply also raised a concern that the pace of AI-implemented work is hard for the community to follow; the owner has not answered yet. Epic, Amazon, Snap and Apple were not rechecked in this pass because the browser was disconnected.
 
+## Reply to Stéphane; wiki admin requested — 2026-12-25
+
+On the owner's instruction, a reply went to Stéphane on the same thread, with glob2-devel, Leo and Kyle CC'd. It answers the concern about pace (an unusual, one-off period of intense work by the owner, not only AI), asks for the wiki account Genixpro to be made an administrator on globulation2.org, and asks which address to use for store invites, off-list. The Main Page is locked to administrators, so the news and links wait on this. Planned after that: a deeper cleanup of old pages, and automation for release news and download links. Gmail message ID `1a2afdcc56b37f8e`.
+
 ## Status
 
 | Person | Platform custody | GitHub owner role for Bradley | Invite email |
 | --- | --- | --- | --- |
-| Stéphane Magnenat | Agreed 2026-12-25. No platform invites sent yet | Granted 2026-12-25 | — |
+| Stéphane Magnenat | Agreed 2026-12-25. No platform invites sent yet. Wiki admin for Genixpro requested 2026-12-25 | Granted 2026-12-25 | Asked 2026-12-25 |
 | Leo Wandersleb | Awaiting reply | Awaiting reply | — |
 | Kyle Lutze | Agreed 2026-12-23. **Accepted:** Google Play (seen Active 2026-12-25). **Invited 2026-12-24, not yet accepted:** Epic (expires 2026-12-31), Amazon, Snap Store, Apple (not rechecked 2026-12-25). **Active:** Google Cloud Viewer. **Open:** Microsoft, itch.io, Game Jolt, Newgrounds, GamePix, CrazyGames | "That's up to Stéphane" | Using the known contact address unless Kyle gives another |
 
