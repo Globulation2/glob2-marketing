@@ -183,6 +183,8 @@ The owner has confirmed with the original authors that they are happy for the ga
 - The main menu has Discord community and no Play online.
 - During the lesson the game showed "High-resolution artwork is off for this session to keep…": the runtime turned HD art off in this browser session. This is worth checking with the HD-art work.
 
+**Game Jolt 0.11.1000 live, 2026-12-28.** For 0.11.10.0, the owner uploaded `glob2-0.11.10.0-gamejolt.zip` (129 MB) as the browser build of a new release. Claude set the version to 0.11.1000, turned on fit to screen (HTTPS on), saved the build (Active) and published the release. The public overview API lists one release (0.11.1000, published) and one build (the 0.11.10.0 zip, active). Opened from the package page, the game loads with textured terrain and the new map gallery.
+
 **Game Jolt 0.11.903 live, 2026-11-29.** For patch 0.11.9.3 (memory use and visual glitches), the owner asked to update the portal copies. Claude downloaded `glob2-0.11.9.3-gamejolt.zip` (117 MB) from browser-release run 46268057543, opened a new release, and set the version to 0.11.903. The owner uploaded the zip as the browser build. Claude turned on fit to screen (HTTPS on), saved the build (Active) and saved the release as a draft. After the owner said "Publish Game Jolt", Claude published it.
 - The public page lists version 0.11.903.
 - gamejolt.net loads the main menu with textured terrain, the HD buildings and version 0.11.9.3.
