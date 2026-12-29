@@ -2,6 +2,25 @@
 
 [Planning index](README.md) · [Social account inventory](../facts/social-media-accounts.md) · [Social media strategy](social-media-strategy.md) · [Channel C06: long-form video and livestreams](../analysis/channels-and-business-models.md) · [Stream rig code](../tools/twitch-stream/README.md)
 
+## Update — 2026-12-29: stream switched off
+
+At the user's request, Claude Plays Glob was stopped on the streaming laptop and disabled so that it does not start at boot. It was broadcasting live until then, run by the [stream rig](../tools/twitch-stream/README.md) in this repository.
+
+- **Stopped and disabled (user services):** `glob2-stream` and `glob2-stream-highlights`.
+- **Stopped and disabled (system services):** `glob2-stream-xorg`, `glob2-agent-proxy` and `glob2-agent-egress`.
+- **Game closed.** Match 345 (vs Cortex) was the last one started, and it ended without a result.
+- **Checked:** no stream processes were left running. No cron job, timer, desktop autostart entry or login script starts the stream. A reboot has not been tested.
+- **Kept:** code, settings, unit files and logs.
+
+Rerunning `autostart/install-autostart.sh`, `display/install-xorg-display.sh` or `sandbox/install-agent-sandbox.sh` enables their services again.
+
+To bring the stream back, with the user's go-ahead, run these on the streaming laptop. The system services come first because they provide the display and the agents' network limits. The second command goes live on Twitch.
+
+```bash
+sudo systemctl enable --now glob2-agent-egress glob2-agent-proxy glob2-stream-xorg
+systemctl --user enable --now glob2-stream glob2-stream-highlights
+```
+
 ## Update — 2026-11-26
 
 The Claude Plays Glob stream moved to a new harness on another machine, and the local setup on this machine was deleted. The rig code in [tools/twitch-stream](../tools/twitch-stream/README.md) is still in the repository. This record does not track that harness, and the stream's live status is not recorded here. The rest of this file is kept as the historical record of the local rig.
